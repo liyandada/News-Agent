@@ -1,7 +1,74 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-07 04:02
+**最后更新时间**: 2026-12-07 16:41
+
+---
+
+## 🆕 最新更新 (2026-12-07 16:41)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Will the U.S. government shut down this week? Here are the odds.](https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 16:14
+
+#### [Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says](https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:51
+
+#### [Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.](https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:44
+
+#### [Nvidia’s stock drops as 10-Q delay raises fresh questions for investors](https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:39
+
+#### [My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?](https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:35
+
+#### [Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings](https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:02
+
+#### [What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move](https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 15:01
+
+#### [Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 14:40
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Nvidia shares fall 5% after delay to quarterly report](https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 16:00
+
+#### [Tesla and SpaceX end talks over blockbuster merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 15:52
+
+#### [SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’](https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 15:37
+
+#### [Crypto companies accelerate plans to tackle AI security threat](https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 13:21
+
+#### [AI encryption warnings prompt ‘panic and confusion’ in corporate America](https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 13:00
+
+#### [How US-China rivalry makes AI more dangerous](https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 12:29
+
+#### [Accenture fires Americas chief over relationship with employee](https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 11:35
+
+#### [Amazon backs founder Bezos’s Blue Origin at $140bn valuation](https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 10:30
+
+#### [The bond yield that rules the world](https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 05:00
+
+#### [Greg Brockman steps out of Altman’s shadow at OpenAI](https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 05:00
+
+#### [EU capitals in ‘messy’ talks to clinch deal on cars and carbon](https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 05:00
+
+#### [The landmark 35-hour working week deal that is a ‘beacon’ for German industry](https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 04:00
 
 ---
 

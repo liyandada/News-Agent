@@ -1,7 +1,152 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-07 03:59
+**最后更新时间**: 2026-12-07 16:39
+
+---
+
+## 🆕 最新更新 (2026-12-07 16:39)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [扣子官宣品牌升级为“TRAE轻量版”](https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html)
+**发布时间**: 2026-12-07 18:22
+
+#### [AI芯片越做越大，先进封装怎么跟？](https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html)
+**发布时间**: 2026-12-07 18:18
+
+#### [碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条](https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html)
+**发布时间**: 2026-12-07 18:14
+
+#### [独家丨Adobe Zhoutong Zhang将加入腾讯混元](https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html)
+**发布时间**: 2026-12-07 18:12
+
+#### [碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺](https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html)
+**发布时间**: 2026-12-07 16:59
+
+#### [商汤大装置携手昆明市呈贡区，打造万P国产智算集群](https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html)
+**发布时间**: 2026-12-07 16:09
+
+#### [中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约](https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html)
+**发布时间**: 2026-12-07 15:21
+
+#### [伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026](https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html)
+**发布时间**: 2026-12-07 14:01
+
+#### [奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026](https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html)
+**发布时间**: 2026-12-07 13:57
+
+#### [从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地](https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html)
+**发布时间**: 2026-12-07 13:55
+
+#### [Google 又把 Agent 玩出新高度：解析分子结构、重写 17 万行代码、攻克 70 年数学难题](https://www.leiphone.com/category/ai/OmD8dLuGMtNKB82R.html)
+**发布时间**: 2026-12-07 13:42
+
+#### [具身数采的风向变了：模型公司正在成为主角](https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html)
+**发布时间**: 2026-12-07 11:16
+
+#### [中国模型的大规模 RL 终于跑通了](https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html)
+**发布时间**: 2026-12-07 09:59
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Phoenix AWS Quick User Group gets hands-on with agentic AI](https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/)
+**发布时间**: 2026-12-07 16:25
+
+#### [Bring dashboards, datasets, and agents into one AWS Quick conversation](https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/)
+**发布时间**: 2026-12-07 16:24
+
+#### [Migrate your Microsoft Copilot agents to AWS Quick](https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/)
+**发布时间**: 2026-12-07 16:24
+
+#### [Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 16:22
+
+#### [Best practices for reducing image summarization costs with prompt engineering strategies](https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/)
+**发布时间**: 2026-12-07 16:20
+
+#### [Governed AI at scale: How CNX built Dwight on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/)
+**发布时间**: 2026-12-07 16:20
+
+#### [How to use prompt caching for LLMs on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/)
+**发布时间**: 2026-12-07 16:19
+
+#### [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 16:16
+
+#### [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/)
+**发布时间**: 2026-12-07 16:15
+
+#### [Agentic OS: How AWS Quick runs and coordinates agents](https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/)
+**发布时间**: 2026-12-07 16:13
+
+#### [Foundation first: an agentic approach to foundation model development](https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/)
+**发布时间**: 2026-12-07 16:12
+
+#### [Build a governed generative AI inference solution on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/)
+**发布时间**: 2026-12-07 16:10
+
+#### [Scale your existing agent CLI with AWS Batch and Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/)
+**发布时间**: 2026-12-07 16:07
+
+#### [How Telia scales team-owned AI agents on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 16:04
+
+#### [How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 16:03
+
+#### [Cross-agent semantic memory with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 16:01
+
+#### [How Capital One associates built agentic AI skills in the AWS AI League](https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/)
+**发布时间**: 2026-12-07 16:00
+
+#### [Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-07 15:58
+
+#### [Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks](https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/)
+**发布时间**: 2026-12-07 15:57
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？](https://www.qbitai.com/2026/12/515849.html)
+**发布时间**: 2026-12-07 10:21
+
+#### [一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机](https://www.qbitai.com/2026/12/515845.html)
+**发布时间**: 2026-12-07 09:22
+
+#### [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html)
+**发布时间**: 2026-12-07 08:03
+
+#### [无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化](https://www.qbitai.com/2026/12/515803.html)
+**发布时间**: 2026-12-07 07:47
+
+#### [就在周三！MEET2027就要来了！](https://www.qbitai.com/2026/12/515731.html)
+**发布时间**: 2026-12-07 07:26
+
+#### [中国电信的285B大模型正式发布！我们一口气测了7个场景](https://www.qbitai.com/2026/12/515753.html)
+**发布时间**: 2026-12-07 07:21
+
+#### [离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…](https://www.qbitai.com/2026/12/515687.html)
+**发布时间**: 2026-12-07 06:21
+
+#### [百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利](https://www.qbitai.com/2026/12/515669.html)
+**发布时间**: 2026-12-07 04:55
+
+#### [从looped到回环：脸谱心智发布回环模型基准LoopBench](https://www.qbitai.com/2026/12/515661.html)
+**发布时间**: 2026-12-07 03:48
+
+#### [用不完的Token别浪费！现在可以拿去攻克世纪数学难题了](https://www.qbitai.com/2026/12/515631.html)
+**发布时间**: 2026-12-07 03:47
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [What does it mean to be a scientist in a world with AI?](https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207)
+**发布时间**: 2026-12-07 09:00
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
+**发布时间**: 2026-12-07 00:00
 
 ---
 

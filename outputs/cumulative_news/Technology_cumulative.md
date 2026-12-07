@@ -1,7 +1,140 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-07 04:02
+**最后更新时间**: 2026-12-07 16:41
+
+---
+
+## 🆕 最新更新 (2026-12-07 16:41)
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [国产大模型，出了一口恶气](http://www.geekpark.net/news/375027)
+**发布时间**: 2026-12-07 22:19
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [主业增长疲软，春晖智控押注春晖仪表“并表救业绩”|并购一线](https://www.tmtpost.com/8231888.html)
+**发布时间**: 2026-12-07 20:40
+
+#### [Mini LED背光技术救不了电视行业](https://www.tmtpost.com/8231643.html)
+**发布时间**: 2026-12-07 19:01
+
+#### [人类终于找到红斑狼疮的“命门”](https://www.tmtpost.com/8231625.html)
+**发布时间**: 2026-12-07 18:53
+
+#### [三大门户的AI避险记](https://www.tmtpost.com/8231640.html)
+**发布时间**: 2026-12-07 18:53
+
+#### [五年前拼命买，现在排队卖：全球CXO集体做减法](https://www.tmtpost.com/8231518.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药](https://www.tmtpost.com/8231521.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [一大波米哈游玩家竟然集体上岛种地养老了](https://www.tmtpost.com/8231581.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [从《姜子牙》到《疍家风云》：老牌导演，自学用AI拍动画长片](https://www.tmtpost.com/8231535.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [MiniMax不是慕容复](https://www.tmtpost.com/8231542.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [具身智能热潮中，他们给AI恋人“手搓”身体](https://www.tmtpost.com/8231597.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [侵入式脑机接口最空的一层，在卖出去之后](https://www.tmtpost.com/8231547.html)
+**发布时间**: 2026-12-07 18:43
+
+#### [华锐精密拟7.2亿收购明和通达加码PCB钻针，刀具提价红利渐弱、协同待验证 ｜并购一线](https://www.tmtpost.com/8231483.html)
+**发布时间**: 2026-12-07 17:29
+
+#### [万亿光伏出海大变局](https://www.tmtpost.com/8231486.html)
+**发布时间**: 2026-12-07 16:17
+
+#### [合成数据：具身智能的"预制菜"，不是"满汉全席"](https://www.tmtpost.com/8231374.html)
+**发布时间**: 2026-12-07 16:17
+
+#### [3C 风波背后，安克还困在组织里](https://www.tmtpost.com/8231230.html)
+**发布时间**: 2026-12-07 16:17
+
+#### [人均价值2800万美元，17岁陈广宇加入一场豪赌](https://www.tmtpost.com/8231449.html)
+**发布时间**: 2026-12-07 15:59
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证](https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 19:00
+
+#### [传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机](https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:50
+
+#### [从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察](https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:32
+
+#### [叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题](https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:16
+
+#### [从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京](https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:39
+
+#### [2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录](https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:25
+
+#### [Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京](https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:25
+
+#### [缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路](https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:00
+
+#### [当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit](https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:51
+
+#### [AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾](https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:51
+
+#### [把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践](https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:47
+
+#### [Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构](https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:29
+
+#### [印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了](https://www.infoq.cn/article/LmMG95V1p5ucrUUhJ5xi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:21
+
+#### [给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线](https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 15:00
+
+#### [Pinecone 让 PostgreSQL 边搜边筛，开发者追问：租户数据量差这么多，召回率还能稳住吗？](https://www.infoq.cn/article/IFcdWOvHjm4UujahmcKs?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 14:00
+
+#### [1400 万 Token 上下文怎么训练？谷歌给 MaxText 加了四种并行策略](https://www.infoq.cn/article/YMwVAaCbZMqtCQU1Qfez?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 13:00
+
+#### [5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修](https://www.infoq.cn/article/YEuOLUXkGDBjuqGyuhRE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 12:17
+
+#### [那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天](https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 12:11
+
+#### [快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build](https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 12:01
+
+#### [AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱](https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 12:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/120157)
+**发布时间**: 2026-12-07 18:13
+
+#### [工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
+**发布时间**: 2026-12-07 15:00
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [逛 GitHub 发现一个 4000+ 人点赞的实时翻译工具，实用性很高。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539074&idx=1&sn=be13ae3e763e22ede13c55ba398ea23f)
+**发布时间**: 2026-12-07 11:43
 
 ---
 
