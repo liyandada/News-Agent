@@ -1,7 +1,102 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-08 08:06
+**最后更新时间**: 2026-12-08 20:18
+
+---
+
+## 🆕 最新更新 (2026-12-08 20:18)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [前次募投失约，股价腰斩缺口仍在，美迪凯再募7亿遭灵魂追问](https://www.tmtpost.com/8233565.html)
+**发布时间**: 2026-12-08 22:56
+
+#### [榜单公布｜深耕与价值向上，2026 EDGE AWARDS年度消费品牌榜单揭晓](https://www.tmtpost.com/8233384.html)
+**发布时间**: 2026-12-08 21:07
+
+#### [挂牌22天无人问津、关联方接盘：*ST未名5.59亿剥离七年前的抵债包袱](https://www.tmtpost.com/8233412.html)
+**发布时间**: 2026-12-08 20:45
+
+#### [前次改建未完工，铭普光磁再募12.83亿押注光模块，产能消化隐忧引问询](https://www.tmtpost.com/8233409.html)
+**发布时间**: 2026-12-08 19:56
+
+#### [标的两次营收对赌未达标后，5.6亿的收购能否撑起深圳瑞捷的“第二曲线”| 并购一线](https://www.tmtpost.com/8233377.html)
+**发布时间**: 2026-12-08 19:55
+
+#### [企业AI Coding的生产率J曲线，怎样越过谷底](https://www.tmtpost.com/8233169.html)
+**发布时间**: 2026-12-08 19:33
+
+#### [中美数据中心正在走两条不同的路](https://www.tmtpost.com/8228788.html)
+**发布时间**: 2026-12-08 19:10
+
+#### [一句“饭桌寒暄”，暴露了小红书的商业IP焦虑](https://www.tmtpost.com/8232820.html)
+**发布时间**: 2026-12-08 19:07
+
+#### [虞仁荣84亿并购疑点重重，豪威集团被追问是否“利益输送”](https://www.tmtpost.com/8231969.html)
+**发布时间**: 2026-12-08 19:06
+
+#### [央企又诞生一个新势力，紫金矿业意外成为幕后大赢家](https://www.tmtpost.com/8231541.html)
+**发布时间**: 2026-12-08 19:06
+
+#### [LibTV陈冕：“超越”贾跃亭](https://www.tmtpost.com/8232989.html)
+**发布时间**: 2026-12-08 18:01
+
+#### [大模型2026，谁在领跑谁在陪跑](https://www.tmtpost.com/8233037.html)
+**发布时间**: 2026-12-08 17:51
+
+#### [阿里HappyWan45秒的胜利，和视频模型算不过来的账](https://www.tmtpost.com/8232971.html)
+**发布时间**: 2026-12-08 17:51
+
+#### [如何面试成为大厂的公关总监](https://www.tmtpost.com/8232387.html)
+**发布时间**: 2026-12-08 17:45
+
+#### [即时零售和社区团购，开始互相「抄作业」](https://www.tmtpost.com/8232810.html)
+**发布时间**: 2026-12-08 17:45
+
+#### [M4给MiniMax续命](https://www.tmtpost.com/8232812.html)
+**发布时间**: 2026-12-08 17:45
+
+#### [Claude用户投奔谷歌，反重力再烂都挡不住](https://www.tmtpost.com/8232826.html)
+**发布时间**: 2026-12-08 17:45
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”](https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 18:45
+
+#### [如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南](https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 18:33
+
+#### [700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写](https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 18:24
+
+#### [HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名](https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 18:17
+
+#### [【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？](https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 16:44
+
+#### [Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”](https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 16:23
+
+#### [基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents](https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 16:19
+
+#### [Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”](https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 16:02
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)
+**发布时间**: 2026-12-08 17:00
+
+#### [我的 2026 年度好物](https://sspai.com/post/120162)
+**发布时间**: 2026-12-08 15:21
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [12 个最近 GitHub 上涨得挺快的开源项目，挑了些不太一样的。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539078&idx=1&sn=41685ba055c2807b5798379232466dd1)
+**发布时间**: 2026-12-08 13:21
 
 ---
 

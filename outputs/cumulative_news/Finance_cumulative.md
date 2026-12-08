@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-08 08:06
+**最后更新时间**: 2026-12-08 20:18
+
+---
+
+## 🆕 最新更新 (2026-12-08 20:18)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 19:56
+
+#### [Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy](https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 19:43
+
+#### [4 reasons inflation may have peaked](https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 19:05
+
+#### [Fed likely to forge ahead with rate hikes despite warnings from Wall Street](https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 18:44
+
+#### [The right — and wrong — reasons to buy value stocks in 2027](https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 18:30
+
+#### [I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 18:30
+
+#### [This alternative S&P 500 approach has beaten the market as the tech sector has struggled](https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 18:29
+
+#### [My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.](https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 18:00
+
+#### [A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.](https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 17:56
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [US regulators keep Citi under consent orders in blow to turnaround effort](https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 19:25
+
+#### [US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive](https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 18:42
+
+#### [NSA says foreign actors are ‘actively targeting’ leading US AI companies](https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 18:34
+
+#### [Germany elects first far-right state premier since second world war](https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 17:00
+
+#### [Alexandria Ocasio-Cortez to run for US Senate in 2028](https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 16:07
+
+#### [Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents](https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 15:54
+
+#### [Nato countries can withstand Russian air strikes for just a week, Estonia warns](https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 14:54
+
+#### [Making second homes great again for billionaires](https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 14:21
+
+#### [Rubio and Vance’s futile battle to succeed Trump](https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 12:42
+
+#### [US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says](https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 12:00
 
 ---
 

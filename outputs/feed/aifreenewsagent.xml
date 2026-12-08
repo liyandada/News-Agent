@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 08 Dec 2026 08:01:00 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 08:06:41 GMT</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 20:15:00 GMT</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:18:02 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,183 +14,155 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话</title>
-      <link>https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html</link>
-      <description>&lt;![CDATA[STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 11:11:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html</guid>
+      <title>Data centers can produce pollution that is detectable from space, MIT study finds</title>
+      <link>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</link>
+      <description>&lt;![CDATA[Data centers can produce pollution that is detectable from space, MIT study finds]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 14:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台</title>
-      <link>https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html</link>
-      <description>&lt;![CDATA[雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 11:06:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html</guid>
+      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
+      <link>https://huggingface.co/blog/allenai/specter3</link>
+      <description>&lt;![CDATA[SPECTER3: Embeddings for scientific search and patent retrieval]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 20:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>1688重启“B2B双11”商人节，多项采购优惠助力年终备货</title>
-      <link>https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html</link>
-      <description>&lt;![CDATA[1688重启“B2B双11”商人节，多项采购优惠助力年终备货]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html</guid>
+      <title>How CentralSquare builds and tests software with AI-driven development</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/</link>
+      <description>&lt;![CDATA[How CentralSquare builds and tests software with AI-driven development]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨</title>
-      <link>https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html</link>
-      <description>&lt;![CDATA[曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 09:23:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html</guid>
+      <title>Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/</link>
+      <description>&lt;![CDATA[Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
-      <link>https://www.qbitai.com/2026/12/515954.html</link>
-      <description>&lt;![CDATA[GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 05:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515954.html</guid>
+      <title>千问创作上线HappyWan，首次生成限时免费</title>
+      <link>https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</link>
+      <description>&lt;![CDATA[千问创作上线HappyWan，首次生成限时免费]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 18:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>当算力狂奔，谁来调度数据中心的”算电热冷”？</title>
-      <link>https://www.qbitai.com/2026/12/515936.html</link>
-      <description>&lt;![CDATA[当算力狂奔，谁来调度数据中心的”算电热冷”？]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 02:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515936.html</guid>
+      <title>深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？</title>
+      <link>https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html</link>
+      <description>&lt;![CDATA[深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 18:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</title>
-      <link>https://www.qbitai.com/2026/12/515917.html</link>
-      <description>&lt;![CDATA[阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 02:51:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515917.html</guid>
+      <title>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</title>
+      <link>https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</link>
+      <description>&lt;![CDATA[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 17:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座</title>
-      <link>https://www.qbitai.com/2026/12/515914.html</link>
-      <description>&lt;![CDATA[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 02:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515914.html</guid>
+      <title>首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发</title>
+      <link>https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html</link>
+      <description>&lt;![CDATA[首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 17:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局</title>
-      <link>https://www.qbitai.com/2026/12/515904.html</link>
-      <description>&lt;![CDATA[比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 02:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515904.html</guid>
+      <title>马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付</title>
+      <link>https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html</link>
+      <description>&lt;![CDATA[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 16:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>比亚迪11月销量超50万辆创新高 连续7个月同比增长</title>
-      <link>https://www.qbitai.com/2026/12/515899.html</link>
-      <description>&lt;![CDATA[比亚迪11月销量超50万辆创新高 连续7个月同比增长]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 02:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515899.html</guid>
+      <title>剪映官方插件独家上线豆包工作一周，使用次数超1000万</title>
+      <link>https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html</link>
+      <description>&lt;![CDATA[剪映官方插件独家上线豆包工作一周，使用次数超1000万]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank</title>
-      <link>https://www.qbitai.com/2026/12/515891.html</link>
-      <description>&lt;![CDATA[1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 01:01:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515891.html</guid>
+      <title>碳硅道统｜全维推演（16）：基础研究——文明的认知根系</title>
+      <link>https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html</link>
+      <description>&lt;![CDATA[碳硅道统｜全维推演（16）：基础研究——文明的认知根系]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:41:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>KV Cache成本狂降99.4%！MiniMax源神启动</title>
-      <link>https://www.qbitai.com/2026/12/515883.html</link>
-      <description>&lt;![CDATA[KV Cache成本狂降99.4%！MiniMax源神启动]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515883.html</guid>
+      <title>全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式</title>
+      <link>https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html</link>
+      <description>&lt;![CDATA[全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>2026-12-08日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-08/</link>
-      <description>&lt;![CDATA[2026-12-08日刊]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 03:09:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-08/</guid>
+      <title>帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”</title>
+      <link>https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html</link>
+      <description>&lt;![CDATA[帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 14:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Post-quantum SSH on the Hub</title>
-      <link>https://huggingface.co/blog/ssh-post-quantum</link>
-      <description>&lt;![CDATA[Post-quantum SSH on the Hub]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/ssh-post-quantum</guid>
+      <title>在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源</title>
+      <link>https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html</link>
+      <description>&lt;![CDATA[在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 14:29:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
-      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
-      <description>&lt;![CDATA[American Manufacturing Needs You, NVIDIA’s Suppliers Say]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 23:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</guid>
+      <title>Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</title>
+      <link>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</link>
+      <description>&lt;![CDATA[Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 16:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>NVIDIA Open Models Invite Researchers to Break Ground Across Fields</title>
-      <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
-      <description>&lt;![CDATA[NVIDIA Open Models Invite Researchers to Break Ground Across Fields]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 22:09:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/neurips-open-models-research/</guid>
+      <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
+      <link>https://www.qbitai.com/2026/12/516051.html</link>
+      <description>&lt;![CDATA[全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516051.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</link>
-      <description>&lt;![CDATA[Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 21:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</guid>
+      <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
+      <link>https://www.qbitai.com/2026/12/516032.html</link>
+      <description>&lt;![CDATA[打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516032.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</link>
-      <description>&lt;![CDATA[High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 17:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/</guid>
+      <title>倒计时1天！明天一起MEET2027！</title>
+      <link>https://www.qbitai.com/2026/12/515992.html</link>
+      <description>&lt;![CDATA[倒计时1天！明天一起MEET2027！]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 10:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515992.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Unify multi-service authentication for AI agents with AgentCore Gateway</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</link>
-      <description>&lt;![CDATA[Unify multi-service authentication for AI agents with AgentCore Gateway]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 16:54:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>How Commonwealth Bank of Australia built agentic data lineage</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</link>
-      <description>&lt;![CDATA[How Commonwealth Bank of Australia built agentic data lineage]]&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 16:45:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>](https://www.qbitai.com/2026/11/508236.html)
-**发布时间**: 2026-11-07 03:31
-
----
-
-## 🆕 最新更新 (2026-11-07 11:29)
-### 📰 来源: [雷峰网</title>
-      <link>https://www.leiphone.com/feed</link>
-      <description>&lt;![CDATA[](https://www.qbitai.com/2026/11/508236.html)
-**发布时间**: 2026-11-07 03:31
-
----
-
-## 🆕 最新更新 (2026-11-07 11:29)
-### 📰 来源: [雷峰网]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 08:01:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/feed</guid>
+      <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
+      <link>https://www.qbitai.com/2026/12/515980.html</link>
+      <description>&lt;![CDATA[芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 08:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515980.html</guid>
       <category>Ai</category>
     </item>
   </channel>

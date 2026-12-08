@@ -1,7 +1,79 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-08 08:01
+**最后更新时间**: 2026-12-08 20:15
+
+---
+
+## 🆕 最新更新 (2026-12-08 20:15)
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Data centers can produce pollution that is detectable from space, MIT study finds](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
+**发布时间**: 2026-12-09 14:20
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
+**发布时间**: 2026-12-08 20:06
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/)
+**发布时间**: 2026-12-08 19:52
+
+#### [Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)
+**发布时间**: 2026-12-08 19:17
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [千问创作上线HappyWan，首次生成限时免费](https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html)
+**发布时间**: 2026-12-08 18:52
+
+#### [深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？](https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html)
+**发布时间**: 2026-12-08 18:52
+
+#### [钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)
+**发布时间**: 2026-12-08 17:25
+
+#### [首单已落地！国内首款口服减重GLP-1药物穆优达®在美团买药线上首发](https://www.leiphone.com/category/industrynews/WkMdalktOgp25Lo6.html)
+**发布时间**: 2026-12-08 17:10
+
+#### [马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)
+**发布时间**: 2026-12-08 16:13
+
+#### [剪映官方插件独家上线豆包工作一周，使用次数超1000万](https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html)
+**发布时间**: 2026-12-08 15:44
+
+#### [碳硅道统｜全维推演（16）：基础研究——文明的认知根系](https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html)
+**发布时间**: 2026-12-08 15:41
+
+#### [全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式](https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html)
+**发布时间**: 2026-12-08 15:38
+
+#### [帮听障骑手缩小收入差距，淘宝闪购“无声骑士”项目入选硅谷全球“创新图谱”](https://www.leiphone.com/category/industrynews/fzh0XMQPChhQ0lY5.html)
+**发布时间**: 2026-12-08 14:37
+
+#### [在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源](https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html)
+**发布时间**: 2026-12-08 14:29
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
+**发布时间**: 2026-12-08 16:12
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜](https://www.qbitai.com/2026/12/516051.html)
+**发布时间**: 2026-12-08 15:42
+
+#### [打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版](https://www.qbitai.com/2026/12/516032.html)
+**发布时间**: 2026-12-08 15:31
+
+#### [倒计时1天！明天一起MEET2027！](https://www.qbitai.com/2026/12/515992.html)
+**发布时间**: 2026-12-08 10:33
+
+#### [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
+**发布时间**: 2026-12-08 08:12
 
 ---
 
