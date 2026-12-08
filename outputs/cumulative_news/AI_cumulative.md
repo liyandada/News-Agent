@@ -1,7 +1,82 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-07 16:39
+**最后更新时间**: 2026-12-08 08:01
+
+---
+
+## 🆕 最新更新 (2026-12-08 08:01)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话](https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html)
+**发布时间**: 2026-12-08 11:11
+
+#### [雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台](https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html)
+**发布时间**: 2026-12-08 11:06
+
+#### [1688重启“B2B双11”商人节，多项采购优惠助力年终备货](https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html)
+**发布时间**: 2026-12-08 11:00
+
+#### [曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨](https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html)
+**发布时间**: 2026-12-08 09:23
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](https://www.qbitai.com/2026/12/515954.html)
+**发布时间**: 2026-12-08 05:59
+
+#### [当算力狂奔，谁来调度数据中心的”算电热冷”？](https://www.qbitai.com/2026/12/515936.html)
+**发布时间**: 2026-12-08 02:58
+
+#### [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)
+**发布时间**: 2026-12-08 02:51
+
+#### [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)
+**发布时间**: 2026-12-08 02:50
+
+#### [比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局](https://www.qbitai.com/2026/12/515904.html)
+**发布时间**: 2026-12-08 02:39
+
+#### [比亚迪11月销量超50万辆创新高 连续7个月同比增长](https://www.qbitai.com/2026/12/515899.html)
+**发布时间**: 2026-12-08 02:34
+
+#### [1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank](https://www.qbitai.com/2026/12/515891.html)
+**发布时间**: 2026-12-08 01:01
+
+#### [KV Cache成本狂降99.4%！MiniMax源神启动](https://www.qbitai.com/2026/12/515883.html)
+**发布时间**: 2026-12-08 00:50
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-08日刊](https://hex2077.dev/docs/2026-12/2026-12-08/)
+**发布时间**: 2026-12-08 03:09
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
+**发布时间**: 2026-12-08 00:00
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)
+**发布时间**: 2026-12-07 23:05
+
+#### [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/)
+**发布时间**: 2026-12-07 22:09
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)
+**发布时间**: 2026-12-07 21:20
+
+#### [High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache](https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/)
+**发布时间**: 2026-12-07 17:08
+
+#### [Unify multi-service authentication for AI agents with AgentCore Gateway](https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/)
+**发布时间**: 2026-12-07 16:54
+
+#### [How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/)
+**发布时间**: 2026-12-07 16:45
 
 ---
 

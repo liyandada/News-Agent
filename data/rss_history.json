@@ -2,36 +2,6 @@
   "published_articles": {
     "AI": {},
     "Technology": {
-      "2c7df3eb6d0c6cb75c03ce6b14a7a81b9105f1f819efd71d2561d95bbd88e4c0": {
-        "title": "从约束到进化：Ontology 与 AI 自迭代的实践｜AICon北京",
-        "link": "https://www.infoq.cn/article/sy9XMK3zJ3jPwHBN5fQV?utm_source=rss&utm_medium=article",
-        "published_date": "Sun, 08 Nov 2026 10:00:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.123517"
-      },
-      "8c996d01d3e72a3dc838ccad1df2da6bb6050618a98fe7f87d86b30cb31178c8": {
-        "title": "自动路由真能省钱吗？便宜模型出错后，人类修一小时可能更贵",
-        "link": "https://www.infoq.cn/article/gOcDmZM2MPAQhWtNb6IJ?utm_source=rss&utm_medium=article",
-        "published_date": "Sun, 08 Nov 2026 09:00:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.123524"
-      },
-      "daa09b28e2703dcc1a162b48ab4a48d558443d9fbc57e436c10bda7150a9516e": {
-        "title": "Edge AI Daily 早报（11月8日）",
-        "link": "https://www.tmtpost.com/8197405.html",
-        "published_date": "Sun, 08 Nov 2026 08:58:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.123526"
-      },
-      "ac1c1310769a39b0fc5e022f6bb78fbcecc50cde050dc8ecf85f7dc0155b8556": {
-        "title": "收购 EA 后，银湖资本与沙特基金 250 亿美元报价 Unity；超10万款应用已适配iPhone Duo；美国再发生 NVIDIA AI 设备失窃案",
-        "link": "http://www.geekpark.net/news/373649",
-        "published_date": "Sun, 08 Nov 2026 08:57:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.123528"
-      },
-      "cb914077073fd879cf2bd35d481832e382d54161a668ee51c8f362adc087477d": {
-        "title": "「全球最速」之后，比亚迪仰望推出了一台「全球最豪」的新车",
-        "link": "http://www.geekpark.net/news/373647",
-        "published_date": "Sat, 07 Nov 2026 23:37:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.123529"
-      },
       "53b69ce2862e169b9f3eaf3998e72c6cbe9709cf6eae31fecacd9ac581d4b1d9": {
         "title": "为什么「陪伴」，注定是 Personal AI 的核心",
         "link": "http://www.geekpark.net/news/373653",
@@ -8203,69 +8173,213 @@
         "link": "https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539074&idx=1&sn=be13ae3e763e22ede13c55ba398ea23f",
         "published_date": "Mon, 07 Dec 2026 11:43:00 GMT",
         "first_seen": "2026-12-07T16:41:47.312697"
+      },
+      "cb9c5aa1aed65257a9096834c9d49bd89f890ace9697f68cf334078603668157": {
+        "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+        "link": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 15:37:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991543"
+      },
+      "3178e39ac010539ef6289578646b8d8baa03a59ecfdd704724427edef6388eb4": {
+        "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
+        "link": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 15:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991557"
+      },
+      "d660b2af238836b206c724956adede71c0ea1ec0a2135941287c253539150f65": {
+        "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+        "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 15:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991560"
+      },
+      "d725a457c2e68823bdd766fefd31cb61b5713aab01ffa34eec7e3d6ff89eb658": {
+        "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+        "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 14:52:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991562"
+      },
+      "a699810a27a3ad6d1ce7507c5a19d3205ff4f4204355146d4054f114237f5241": {
+        "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+        "link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 14:41:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991563"
+      },
+      "cd4dac936ece884040142b47c801f25b4e6f76131d5546ea6d433bd6e1c95b29": {
+        "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+        "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 14:18:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991565"
+      },
+      "1ca45e1e716b8c5ff1a0f189bdc4840ed95ee5bd3362b4cb8c48972c846c020c": {
+        "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+        "link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 14:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991566"
+      },
+      "e09ffbf1f6ba0aa7bf4cb6dbfb8281d84afbcde1cf28b21d21fd0d0713e845ed": {
+        "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "link": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 13:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991568"
+      },
+      "1c0f586a90fc09dbff8330b53484b824d9e81aeb3af4a12906768ec33a868db7": {
+        "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "link": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 12:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991569"
+      },
+      "7907e4aa04de19cb2402a41778a804c9aa1fa1cc0197fbc74215023924989fa4": {
+        "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 12:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991571"
+      },
+      "68f75065faf148485b7c3dc927cdb866ed5a9ec9bd5f1cfe67c782d5963cbccc": {
+        "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+        "link": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 11:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991572"
+      },
+      "f1d933ebd8f2cc48ce12e032cb393755cabc49fec706433888e1e63891ac1e4b": {
+        "title": "面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京",
+        "link": "https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 08 Dec 2026 10:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991573"
+      },
+      "121a3f398eba82df8cbde5c435db8149007a8d823666428847003253ae2eedd7": {
+        "title": "亦诺微医药：十年累亏超26.5亿，流动性风险突出",
+        "link": "https://www.tmtpost.com/8231353.html",
+        "published_date": "Tue, 08 Dec 2026 15:12:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991575"
+      },
+      "8f62151d500dc902727e1bb1dadfcf50de11b7d1c46c3fb3f0e65f62e481eb53": {
+        "title": "博纳西亚：营收连降，申报前夕现突击入股，实控人四年持续套现超2.7亿",
+        "link": "https://www.tmtpost.com/8231358.html",
+        "published_date": "Tue, 08 Dec 2026 15:11:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991576"
+      },
+      "bc9d67b8d824e470557aa525e0822875cd97c60536a09f70fb27112068a2ee4d": {
+        "title": "2026，谁是IPO第一城？",
+        "link": "https://www.tmtpost.com/8232724.html",
+        "published_date": "Tue, 08 Dec 2026 14:26:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991578"
+      },
+      "d3ae3bd8833339ebdc8fe8d9726e126e542c7631f12bb23e0a88c78f04e7e2da": {
+        "title": "OpenAI：糟了，我成北美大豆包了",
+        "link": "https://www.tmtpost.com/8232723.html",
+        "published_date": "Tue, 08 Dec 2026 14:20:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991579"
+      },
+      "da5e01fd55e00be22700293c27a58c92e3fd5a338deb7201c9fa0c80890c3aa7": {
+        "title": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马",
+        "link": "https://www.tmtpost.com/8232302.html",
+        "published_date": "Tue, 08 Dec 2026 14:11:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991580"
+      },
+      "5c5ed685f42b241f6124318e82564932dbc78c49463319aeecb650d5edfee572": {
+        "title": "光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空",
+        "link": "https://www.tmtpost.com/8232688.html",
+        "published_date": "Tue, 08 Dec 2026 14:08:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991581"
+      },
+      "0be0fae8f0fc41a70d6d64e5076c2cf56f64ac740b7b605220416494cfee8278": {
+        "title": "雷军一年收获11个IPO，押中宇树、智谱、MiniMax",
+        "link": "https://www.tmtpost.com/8232693.html",
+        "published_date": "Tue, 08 Dec 2026 14:08:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991582"
+      },
+      "3c5da58035712f3378a33e95023cffbb7409b10ea1237cea9bf3fb861c53f6dd": {
+        "title": "梁文锋的作业，印度抄成了笑话",
+        "link": "https://www.tmtpost.com/8232653.html",
+        "published_date": "Tue, 08 Dec 2026 14:06:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991584"
+      },
+      "8536c9a16df82cd3c0abeba5dafe311324676d552d22ec2a880bf6907a6bb1bf": {
+        "title": "45秒一次成片，阿里HappyWan能平衡好效果与价格吗",
+        "link": "https://www.tmtpost.com/8232553.html",
+        "published_date": "Tue, 08 Dec 2026 14:05:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991585"
+      },
+      "4aee6bf6533e9be5985e6a1248c00784613fea5bc9c82df4336dfea1944543bd": {
+        "title": "物理AI第一章，为什么是智驾？",
+        "link": "https://www.tmtpost.com/8232555.html",
+        "published_date": "Tue, 08 Dec 2026 13:27:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991586"
+      },
+      "2df3d12a3b078d64c3ff67df4a639255e125469e839e521f5c2f3553e3b49665": {
+        "title": "一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市",
+        "link": "https://www.tmtpost.com/8232546.html",
+        "published_date": "Tue, 08 Dec 2026 13:27:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991587"
+      },
+      "9c1f1ba74b8d9bfcc47a342c7e0981b72aa4f38ae5cc12482cc80c5fc8823bce": {
+        "title": "管理费打六折、尾佣归零：T类份额改写公募投顾的收费规则",
+        "link": "https://www.tmtpost.com/8232481.html",
+        "published_date": "Tue, 08 Dec 2026 13:27:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991588"
+      },
+      "57a79a9c86fcd0a3471085cee9ba32a2b016bf63673aafa940d18c3625bde385": {
+        "title": "Thrun Says the Future of Transportation Will Leave the Roads Behind",
+        "link": "https://www.tmtpost.com/8232680.html",
+        "published_date": "Tue, 08 Dec 2026 13:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991590"
+      },
+      "14c6c6f9e2bbb8b6bd32057481e9833f3be574520f4b3843f6c8de7c7b3a3328": {
+        "title": "亚马逊清退AI玩具：卖家手里的CPC证书，只是硬件安全",
+        "link": "https://www.tmtpost.com/8231147.html",
+        "published_date": "Tue, 08 Dec 2026 12:19:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991591"
+      },
+      "78449a5e087c9c6e8516663c8c0c20cf41f548e3fe47585d9e0864a0f4ac3fc8": {
+        "title": "Google X Founder Says AI Pushes Humanity Towards Technological Escape Velocity",
+        "link": "https://www.tmtpost.com/8232652.html",
+        "published_date": "Tue, 08 Dec 2026 12:15:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991593"
+      },
+      "f070f08a68ca5f8a42c5088eb12ef765044ded865d268ae237f70d822e5c0535": {
+        "title": "苹果酝酿AI版App Store，一场比“苹果税”更大的生意",
+        "link": "https://www.tmtpost.com/8232549.html",
+        "published_date": "Tue, 08 Dec 2026 12:13:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991594"
+      },
+      "d01d008579f274643a1cd6ebf3ed36d14875bedc854018221819288266a9c021": {
+        "title": "明星下场抢生意、陷高溢价争议，“杂货界爱马仕”还能红多久？",
+        "link": "https://www.tmtpost.com/8232541.html",
+        "published_date": "Tue, 08 Dec 2026 12:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991595"
+      },
+      "b4251b655632e5dc73254cf6f59428d9992b720a9c57363df049ad14f24a9268": {
+        "title": "i人吃出万亿级“一人食”",
+        "link": "https://www.tmtpost.com/8232171.html",
+        "published_date": "Tue, 08 Dec 2026 12:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991596"
+      },
+      "cab5ef9f244b1761de853afa7649a6dea9bc52736815dc098a0c7f8bf18369cf": {
+        "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+        "link": "https://sspai.com/post/120065",
+        "published_date": "Tue, 08 Dec 2026 11:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991597"
+      },
+      "2a3636a7b06e26fe96babf9fb49339a9db2e296521d582ea943ea474a50c5d1b": {
+        "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+        "link": "https://sspai.com/post/120177",
+        "published_date": "Tue, 08 Dec 2026 08:15:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991598"
+      },
+      "e804b62deb7a5a8c65e587286f75dd1795c913d230be84ceb207333e3aabef47": {
+        "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+        "link": "http://www.geekpark.net/news/375031",
+        "published_date": "Tue, 08 Dec 2026 08:41:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991599"
+      },
+      "1848a4b690aed7768fc1c925a3c626f97438666bfad889fd1c10ad24804a3418": {
+        "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+        "link": "http://www.geekpark.net/news/375030",
+        "published_date": "Tue, 08 Dec 2026 01:43:00 GMT",
+        "first_seen": "2026-12-08T08:06:40.991600"
       }
     },
     "Finance": {
-      "6cb44ed6daf75d0f8f50bdb8564802d0392063292f8dbc07ae48895aae6964c3": {
-        "title": "Gunman kills six in Kraków shooting",
-        "link": "https://www.ft.com/content/0fab9ede-4fa1-4f94-b23e-e32f07a6b7df?syn-25a6b1a6=1",
-        "published_date": "Sat, 07 Nov 2026 22:00:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182014"
-      },
-      "92f292a756edd41616d0306de6d39a929c2810fa5f4f7fb0d4fa86c42822a5ec": {
-        "title": "Israel’s president gives Gadi Eisenkot first chance at forming a government",
-        "link": "https://www.ft.com/content/bf737648-b974-4f87-ba0b-958f2aff1163?syn-25a6b1a6=1",
-        "published_date": "Sat, 07 Nov 2026 21:03:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182022"
-      },
-      "67d6dd3da53e430ea3aa66d8fdfb2ce3b3f8c0e57966e3c1392cf5558973a26b": {
-        "title": "Berkshire Hathaway steps up share buybacks with $9.6bn of purchases",
-        "link": "https://www.ft.com/content/1f153350-2377-4e48-a073-0539376eab4c?syn-25a6b1a6=1",
-        "published_date": "Sat, 07 Nov 2026 16:43:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182024"
-      },
-      "8ada5b2a8a167b48c37355c5a3c0ff36692077e85c343b62ded092602c9192f9": {
-        "title": "This retired professor has reinvented himself — as a Taylor Swift scholar",
-        "link": "https://www.marketwatch.com/story/this-retired-professor-has-reinvented-himself-as-a-taylor-swift-scholar-88456c8d?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 20:48:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182025"
-      },
-      "926765b0657e965fd212c693795e3f13af3c12fec2b636f4f740b8d7874478e1": {
-        "title": "Second-guessing my adviser: Is an annuity the right move in this market?",
-        "link": "https://www.marketwatch.com/story/my-adviser-recommended-an-annuity-is-it-the-right-move-in-this-market-environment-00edbbf6?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 20:36:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182027"
-      },
-      "60ceb1cbba29919b85e1c487a5bb39315c9ba246b076737681a762a65e71477d": {
-        "title": "Medicare prescription drug costs will jump 50% in 2027. Doing nothing could cost you.",
-        "link": "https://www.marketwatch.com/story/medicare-prescription-drug-costs-will-jump-50-in-2027-doing-nothing-could-cost-you-b701dfb7?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 19:20:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182028"
-      },
-      "ed1a78ec9a4878240a3f72955eb0ccef2cc171e8ac39ea3627124cd63bbeb972": {
-        "title": "Democrats’ big election win revives a difficult Social Security question: Who pays?",
-        "link": "https://www.marketwatch.com/story/democrats-big-election-win-revives-a-difficult-social-security-question-who-pays-17ba9448?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 17:43:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182029"
-      },
-      "95dc293b0fa529bf7a69f4869ac2ea3684d70bd23444299debd2dad7be6d74ab": {
-        "title": "I’m 65 and worth more than $5.6 million. Can I afford a $200,000 camper?",
-        "link": "https://www.marketwatch.com/story/im-65-and-worth-more-than-5-6-million-can-i-buy-a-200-000-camper-even-though-the-price-feels-crazy-high-55f668f8?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 17:33:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182030"
-      },
-      "a95710924713750238577609729a4d5a4b301ee1594f4fab18934d4638fe0a50": {
-        "title": "The wealthiest 10% of Americans are pulling ahead of everyone else. This is what’s making them richer.",
-        "link": "https://www.marketwatch.com/story/the-wealthiest-10-of-americans-are-pulling-ahead-of-everyone-else-this-is-whats-making-them-richer-bd83c2f6?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 17:04:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182031"
-      },
-      "d12e4a58b440369eb60667eeaf36cf38e2d26f73f48c47ec0984e72686874570": {
-        "title": "The S&P 500 could be dangerously exposed to AI. Here are some simple alternatives.",
-        "link": "https://www.marketwatch.com/story/the-s-p-500-has-become-a-big-ai-bet-here-are-some-simple-alternatives-3c7574a4?mod=mw_rss_topstories",
-        "published_date": "Sat, 07 Nov 2026 16:40:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.182032"
-      },
       "c9189dcbef01385e3485960bfe1e772b3c56d919786cd395487b351246cb2d75": {
         "title": "Anthropic strikes $3.4bn deal to generate gas-fired power for data centres",
         "link": "https://www.ft.com/content/41bf5c6a-9735-4f1a-a8e3-2bcccad58ba0?syn-25a6b1a6=1",
@@ -12837,21 +12951,99 @@
         "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
         "published_date": "Mon, 07 Dec 2026 05:00:00 GMT",
         "first_seen": "2026-12-07T16:41:47.611991"
+      },
+      "6f8d49a98f0774fc5cfe6f8a3d2e817a662047982d0d0d646a0fb1ce32640a65": {
+        "title": "Chinese smugglers reroute AI chips through Europe",
+        "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254839"
+      },
+      "0c114e2d34eb6bf2eab5d5482e979e0115046935069e9a37b6241809b8828bf0": {
+        "title": "Investment-grade inflation",
+        "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254848"
+      },
+      "673174f2afc75904864bc401a6dcce46398712e9776d81c7a96520ce5be41df9": {
+        "title": "Who killed the teen Saturday job?",
+        "link": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254850"
+      },
+      "c75ff7b0cbff82f826d2d83299a30453c2ab77ef2d754fd5d5d98d66f516f0de": {
+        "title": "The book industry is riven with Pangram angst",
+        "link": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254852"
+      },
+      "29e80ebc1c7797dcd3ef951e23f298cca24fcb074680f0d5f4366ea252156907": {
+        "title": "US in talks with Glencore and First Quantum to build copper smelter",
+        "link": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254853"
+      },
+      "9b4d1a77735bd1125cf6f98f4b136311442bd9e6674111d298115497fc3f996c": {
+        "title": "China’s exports jump by a third despite pushback from EU and US",
+        "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 03:14:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254854"
+      },
+      "100d31c550876b675cef261dcec9315a0132efb611a1c282022feb6ef9942e41": {
+        "title": "Trump threatens to cut military aid to Ukraine",
+        "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 02:06:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254856"
+      },
+      "43b4ab0c24fac93f56274719f52d427866f936cd11a79d72f39cac750cb24437": {
+        "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+        "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+        "published_date": "Tue, 08 Dec 2026 01:50:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254857"
+      },
+      "8cf0949ae11ef3a30bac91e04f7b1c8096fdde18a2b71d2d51dd4a85c7f0f74a": {
+        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+        "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+        "published_date": "Tue, 08 Dec 2026 00:38:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254858"
+      },
+      "54afdafbd441a86bfc7527cf2ee26e73be31c2d1456926ae2f482150097dac7b": {
+        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+        "published_date": "Tue, 08 Dec 2026 00:27:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254860"
+      },
+      "d3f17dadddb50112060e2f8cfab07e22ab2b1bbce13b3d12b209b76d2ec9a0b2": {
+        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+        "published_date": "Mon, 07 Dec 2026 23:15:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254861"
+      },
+      "52e7260959ad19e4cdf86e7c36881d1f9e520a0258a202f0a6d0770e4612fbcb": {
+        "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+        "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+        "published_date": "Mon, 07 Dec 2026 21:51:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254862"
+      },
+      "18e5545c5f126f414b6b32158a86ab6a035d7512759e8777aafa47ce95432256": {
+        "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+        "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+        "published_date": "Mon, 07 Dec 2026 21:27:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254863"
+      },
+      "aa46ead972c929df2714b1acc2ef534a78f64a657dc69f1c7daf81f5ab71719e": {
+        "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+        "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+        "published_date": "Mon, 07 Dec 2026 21:24:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254865"
+      },
+      "e44dd53aa05e183bee1136d6c373dc4bf00720649c786ade13a76c45fdad72b9": {
+        "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+        "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+        "published_date": "Mon, 07 Dec 2026 21:18:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.254866"
       }
     },
     "Ai": {
-      "5fd47db537bbee5ee3e21d21297d1540170d9ae08f637543f57549419b2dd22c": {
-        "title": "How to Run NVIDIA Dory 4B with llama.cpp: Loop by Loop Guide",
-        "link": "https://www.marktechpost.com/2026/11/07/coding-guide-nvidia-dory-4b-llama-cpp/",
-        "published_date": "Sat, 07 Nov 2026 19:22:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.026982"
-      },
-      "c6f2b51350c7b3cc1b1e83496f341e7225ab85b8a66fe1bf9a5392d36a49b8f1": {
-        "title": "](https://www.qbitai.com/2026/11/508236.html)\n**发布时间**: 2026-11-07 03:31\n\n---\n\n## 🆕 最新更新 (2026-11-07 11:29)\n### 📰 来源: [雷峰网",
-        "link": "https://www.leiphone.com/feed",
-        "published_date": "Sun, 08 Nov 2026 02:03:00 GMT",
-        "first_seen": "2026-11-08T02:05:22.026993"
-      },
       "b6da04fa9bb0a821fae36f9a0ba06ebc5c3430ebe3691f908d729b49e5409d1b": {
         "title": "终端侧AI：从单点应用走向智能体体验",
         "link": "https://www.leiphone.com/category/chips/aOKsujJpdDvRKj5S.html",
@@ -17921,13 +18113,139 @@
         "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
         "published_date": "Mon, 07 Dec 2026 09:00:00 GMT",
         "first_seen": "2026-12-07T16:41:47.523519"
+      },
+      "d4915a3f0dff401d27e65146cabe04e01b0fb44898628deb0e1fe17497c7da5c": {
+        "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+        "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+        "published_date": "Tue, 08 Dec 2026 11:11:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175714"
+      },
+      "14c1aa9af31e2e11226c86f1c25342721b4e804513a642ce617995d822f25290": {
+        "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
+        "link": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+        "published_date": "Tue, 08 Dec 2026 11:06:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175722"
+      },
+      "f92bfe059193cd26b9ff28ef48e340c7d66ce31d36747706531d6c38f657ef4a": {
+        "title": "1688重启“B2B双11”商人节，多项采购优惠助力年终备货",
+        "link": "https://www.leiphone.com/category/industrynews/GZ2MfawU9AE2D8DR.html",
+        "published_date": "Tue, 08 Dec 2026 11:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175724"
+      },
+      "f047b0829aca4cb599d622902934f0e98c2d20fe10ccd90f70091495d88be893": {
+        "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+        "link": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
+        "published_date": "Tue, 08 Dec 2026 09:23:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175726"
+      },
+      "a7778c61fd5acdd642823a23db0877d56924234f4c0d2db63b54019b3c7124e0": {
+        "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+        "link": "https://www.qbitai.com/2026/12/515954.html",
+        "published_date": "Tue, 08 Dec 2026 05:59:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175728"
+      },
+      "423d9c2c4696719b4eb4039877cc008194818a8c06d586698e2370663c562c7b": {
+        "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+        "link": "https://www.qbitai.com/2026/12/515936.html",
+        "published_date": "Tue, 08 Dec 2026 02:58:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175730"
+      },
+      "6273c2c3f601f2ad86a341b5a736f7ef224c6d945948cc076b7c402c0c3d8cbc": {
+        "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+        "link": "https://www.qbitai.com/2026/12/515917.html",
+        "published_date": "Tue, 08 Dec 2026 02:51:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175731"
+      },
+      "44d9fc221e5ef55db87635ad695b8138ec2a20cd8b2f881fdddcc35f245b3097": {
+        "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "link": "https://www.qbitai.com/2026/12/515914.html",
+        "published_date": "Tue, 08 Dec 2026 02:50:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175733"
+      },
+      "fef638d6de293408aab40a1c747a316497faf575bebc300946112eb9cf5ecc09": {
+        "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+        "link": "https://www.qbitai.com/2026/12/515904.html",
+        "published_date": "Tue, 08 Dec 2026 02:39:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175734"
+      },
+      "d4e2e67700553f418a6a1a72a1039ee292dbe0f2b33cd5f5253e21beac1cd09c": {
+        "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+        "link": "https://www.qbitai.com/2026/12/515899.html",
+        "published_date": "Tue, 08 Dec 2026 02:34:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175735"
+      },
+      "cc592343a6c8236fee919b1b317adc85c64dc178c391ed4b009a113d13af1eb4": {
+        "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+        "link": "https://www.qbitai.com/2026/12/515891.html",
+        "published_date": "Tue, 08 Dec 2026 01:01:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175736"
+      },
+      "7c47212784d0e77b7db95d191c692cce34703e7c527a0a6ec2bf7f26fed33a5b": {
+        "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+        "link": "https://www.qbitai.com/2026/12/515883.html",
+        "published_date": "Tue, 08 Dec 2026 00:50:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175737"
+      },
+      "6693d3f383cf016db009555d173f7f8945245ce17ede966fbac7b652cfb3d424": {
+        "title": "2026-12-08日刊",
+        "link": "https://hex2077.dev/docs/2026-12/2026-12-08/",
+        "published_date": "Tue, 08 Dec 2026 03:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175738"
+      },
+      "4957b3004778a198a5783b73bf70474cda47b9984f9ce18004ad75ca9199e6a3": {
+        "title": "Post-quantum SSH on the Hub",
+        "link": "https://huggingface.co/blog/ssh-post-quantum",
+        "published_date": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175739"
+      },
+      "666158bdb50b873dbf0e9bb21444137bb417556ce170636ce83d92bac473bafc": {
+        "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+        "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+        "published_date": "Mon, 07 Dec 2026 23:05:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175740"
+      },
+      "24d033cc3a4710a6829010e8da57e88249c458a31dac6a4b7287b514ada69fb4": {
+        "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+        "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "published_date": "Mon, 07 Dec 2026 22:09:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175742"
+      },
+      "524c0836968cbef601e2ec7a64136e139d048532f255779fc347f9a2e4530941": {
+        "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "published_date": "Mon, 07 Dec 2026 21:20:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175743"
+      },
+      "63df3375a32bc70cdfd2f8817a26b255436d922a18ac9a0bcdf499c63b9ab98d": {
+        "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+        "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "published_date": "Mon, 07 Dec 2026 17:08:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175744"
+      },
+      "4458494f5771655f6d7f39cadf67138bd9cde7ef1b99c8c5df877c6755d6b673": {
+        "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+        "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "published_date": "Mon, 07 Dec 2026 16:54:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175745"
+      },
+      "d117c8452be9084650d2f41271038b4e0cc84ae95a119d1843330c96abd1fe91": {
+        "title": "How Commonwealth Bank of Australia built agentic data lineage",
+        "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+        "published_date": "Mon, 07 Dec 2026 16:45:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175747"
+      },
+      "c6f2b51350c7b3cc1b1e83496f341e7225ab85b8a66fe1bf9a5392d36a49b8f1": {
+        "title": "](https://www.qbitai.com/2026/11/508236.html)\n**发布时间**: 2026-11-07 03:31\n\n---\n\n## 🆕 最新更新 (2026-11-07 11:29)\n### 📰 来源: [雷峰网",
+        "link": "https://www.leiphone.com/feed",
+        "published_date": "Tue, 08 Dec 2026 08:01:00 GMT",
+        "first_seen": "2026-12-08T08:06:41.175748"
       }
     }
   },
   "last_update": {
     "AI": "2025-11-28T05:21:58.233094",
-    "Technology": "2026-12-07T16:41:47.312699",
-    "Finance": "2026-12-07T16:41:47.611993",
-    "Ai": "2026-12-07T16:41:47.523521"
+    "Technology": "2026-12-08T08:06:40.991602",
+    "Finance": "2026-12-08T08:06:41.254868",
+    "Ai": "2026-12-08T08:06:41.175750"
   }
 }
