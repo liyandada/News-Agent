@@ -1,7 +1,121 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-08 20:18
+**最后更新时间**: 2026-12-09 07:46
+
+---
+
+## 🆕 最新更新 (2026-12-09 07:46)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力](https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 15:25
+
+#### [从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京](https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 15:00
+
+#### [AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营](https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 14:08
+
+#### [基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理](https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 14:07
+
+#### [DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流](https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 14:00
+
+#### [从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换](https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 13:00
+
+#### [生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京](https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 12:00
+
+#### [AWS Context 正式上线，为业务智能体提供免费共享图谱](https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 12:00
+
+#### [AgentCore 现已推出代理质量优化功能，目前处于预览阶段](https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 11:31
+
+#### [Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障](https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 11:31
+
+#### [Datadog Java 生态现状报告](https://www.infoq.cn/article/y5zV9xbHKlKOfXdvNqOa?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 11:00
+
+#### [当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京](https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 10:00
+
+#### [Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎](https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 10:00
+
+#### [谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折](https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 08:45
+
+#### [2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊](https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 08:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [市盈率、市净率、市销率：同一只股票，为什么会出现三张不同的“价签”？](https://www.tmtpost.com/8234157.html)
+**发布时间**: 2026-12-09 14:58
+
+#### [上市公司TOP5济安评估（11月30日至12月6日）](https://www.tmtpost.com/8234152.html)
+**发布时间**: 2026-12-09 14:58
+
+#### [基金市场概况与资产配置观点（11.30—12.06）](https://www.tmtpost.com/8234141.html)
+**发布时间**: 2026-12-09 14:57
+
+#### [微软张祺：AI原生组织不是给流程提速，而是把Agent写进组织架构](https://www.tmtpost.com/8234007.html)
+**发布时间**: 2026-12-09 14:09
+
+#### [跳出模型竞赛，镁信健康走出医疗AI的另一条路](https://www.tmtpost.com/8233856.html)
+**发布时间**: 2026-12-09 13:19
+
+#### [光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE](https://www.tmtpost.com/8233494.html)
+**发布时间**: 2026-12-09 13:04
+
+#### [阿里正在“抢”字节生意](https://www.tmtpost.com/8233607.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [字节重新排座：梁汝波的战争，90后支颖的上位](https://www.tmtpost.com/8233543.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [梁汝波内部信话里有话](https://www.tmtpost.com/8233701.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [字节不再以APP为单位思考](https://www.tmtpost.com/8233525.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [买一送一正在成为现制茶饮的“智商税”](https://www.tmtpost.com/8233411.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [万岁山请来许飞，景区要“抢”演唱会生意？](https://www.tmtpost.com/8233212.html)
+**发布时间**: 2026-12-09 12:28
+
+#### [华尔街彻夜无眠：一天23小时的纳斯达克](https://www.tmtpost.com/8233957.html)
+**发布时间**: 2026-12-09 11:53
+
+#### [成长型企业如何管好复杂生意？佳慧许愿依托SAP ERP云走稳出海路](https://www.tmtpost.com/8233951.html)
+**发布时间**: 2026-12-09 11:52
+
+#### [小众赛道，全球生意：让声音“被看见”的兆华电子，用SAP算清全球经济账](https://www.tmtpost.com/8233945.html)
+**发布时间**: 2026-12-09 11:51
+
+#### [价值判断：涨停板的机会与风险（12月8日）｜上市公司观察](https://www.tmtpost.com/8233938.html)
+**发布时间**: 2026-12-09 11:47
+
+#### [Edge AI Daily 早报（12月9日）](https://www.tmtpost.com/8233620.html)
+**发布时间**: 2026-12-09 11:34
+
+#### [合并黄了，问询来了：马斯克的“AI大一统”，卡在最后一公里](https://www.tmtpost.com/8232873.html)
+**发布时间**: 2026-12-09 11:26
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋](https://sspai.com/post/120073)
+**发布时间**: 2026-12-09 10:41
+
+#### [派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等](https://sspai.com/post/120249)
+**发布时间**: 2026-12-09 08:30
 
 ---
 

@@ -1,7 +1,53 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-08 20:15
+**最后更新时间**: 2026-12-09 07:42
+
+---
+
+## 🆕 最新更新 (2026-12-09 07:42)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [阿里巴巴成立企业AI事业部 陈宇森领衔](https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html)
+**发布时间**: 2026-12-09 12:14
+
+#### [复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知](https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html)
+**发布时间**: 2026-12-09 11:35
+
+#### [12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南](https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html)
+**发布时间**: 2026-12-09 11:11
+
+#### [送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了](https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html)
+**发布时间**: 2026-12-09 10:57
+
+#### [昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio](https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html)
+**发布时间**: 2026-12-09 10:49
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-09日刊](https://hex2077.dev/docs/2026-12/2026-12-09/)
+**发布时间**: 2026-12-09 03:35
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Designing deep-learning models that require less memory and power when deployed](https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209)
+**发布时间**: 2026-12-09 00:00
+
+#### [MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics](https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208)
+**发布时间**: 2026-12-08 16:50
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Global models, local rivers: our flood forecasting pilot with the WMO](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/)
+**发布时间**: 2026-12-08 22:34
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200](https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/)
+**发布时间**: 2026-12-08 21:36
+
+#### [Get transcripts in seconds with the new Amazon Transcribe synchronous API](https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/)
+**发布时间**: 2026-12-08 21:31
 
 ---
 
