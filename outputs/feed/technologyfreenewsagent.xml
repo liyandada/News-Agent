@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 13 Dec 2026 09:55:00 GMT</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 09:55:30 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 10:30:00 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:30:39 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,211 +14,307 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>B站被约谈：分发出去的东西，谁负责</title>
-      <link>https://www.tmtpost.com/8238412.html</link>
-      <description>&lt;![CDATA[B站被约谈：分发出去的东西，谁负责]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238412.html</guid>
+      <title>走！一起去 CES，把你的硬件卖到全世界</title>
+      <link>http://www.geekpark.net/news/375366</link>
+      <description>&lt;![CDATA[走！一起去 CES，把你的硬件卖到全世界]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 18:09:00 GMT</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375366</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>净利涨 105%，英伟达却撕了普华永道的意见</title>
-      <link>https://www.tmtpost.com/8238639.html</link>
-      <description>&lt;![CDATA[净利涨 105%，英伟达却撕了普华永道的意见]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238639.html</guid>
+      <title>豆包手机，没能扛过 2026</title>
+      <link>http://www.geekpark.net/news/375362</link>
+      <description>&lt;![CDATA[豆包手机，没能扛过 2026]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:48:00 GMT</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375362</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Meta不再执着造一个“万物原点”？</title>
-      <link>https://www.tmtpost.com/8238644.html</link>
-      <description>&lt;![CDATA[Meta不再执着造一个“万物原点”？]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238644.html</guid>
+      <title>从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti</title>
+      <link>https://www.tmtpost.com/8239782.html</link>
+      <description>&lt;![CDATA[从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 18:04:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239782.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛</title>
-      <link>https://www.tmtpost.com/8237015.html</link>
-      <description>&lt;![CDATA[澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 16:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237015.html</guid>
+      <title>Anthropic开始用“纯洁度”给公司、人以及AI打分</title>
+      <link>https://www.tmtpost.com/8239840.html</link>
+      <description>&lt;![CDATA[Anthropic开始用“纯洁度”给公司、人以及AI打分]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239840.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode</title>
-      <link>https://www.tmtpost.com/8238444.html</link>
-      <description>&lt;![CDATA[实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 15:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238444.html</guid>
+      <title>证监会最新发声：进一步健全用好稳市机制</title>
+      <link>https://www.tmtpost.com/8239903.html</link>
+      <description>&lt;![CDATA[证监会最新发声：进一步健全用好稳市机制]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239903.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>两场负作用代言，波司登营销部年终奖要没了</title>
-      <link>https://www.tmtpost.com/8238427.html</link>
-      <description>&lt;![CDATA[两场负作用代言，波司登营销部年终奖要没了]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 15:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238427.html</guid>
+      <title>跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务</title>
+      <link>https://www.tmtpost.com/8239285.html</link>
+      <description>&lt;![CDATA[跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239285.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>岚图汽车换帅，卢放留下了怎样的家底？</title>
-      <link>https://www.tmtpost.com/8238453.html</link>
-      <description>&lt;![CDATA[岚图汽车换帅，卢放留下了怎样的家底？]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 15:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238453.html</guid>
+      <title>侯晓楠再变阵，阅文不养“闲干部”</title>
+      <link>https://www.tmtpost.com/8239532.html</link>
+      <description>&lt;![CDATA[侯晓楠再变阵，阅文不养“闲干部”]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239532.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>存算一体，全球芯片厂商的路线分野</title>
-      <link>https://www.tmtpost.com/8238585.html</link>
-      <description>&lt;![CDATA[存算一体，全球芯片厂商的路线分野]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 14:31:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238585.html</guid>
+      <title>视频模型频频上新，形成了三组博弈关系</title>
+      <link>https://www.tmtpost.com/8239688.html</link>
+      <description>&lt;![CDATA[视频模型频频上新，形成了三组博弈关系]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239688.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>张忠谋：在潮汐退去前上岸</title>
-      <link>https://www.tmtpost.com/8238575.html</link>
-      <description>&lt;![CDATA[张忠谋：在潮汐退去前上岸]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 11:24:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238575.html</guid>
+      <title>造车12年，贾跃亭错过了中国汽车工业的黄金十年</title>
+      <link>https://www.tmtpost.com/8239646.html</link>
+      <description>&lt;![CDATA[造车12年，贾跃亭错过了中国汽车工业的黄金十年]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239646.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>时空智能带火了卫星互联网，但安全仍是挑战丨ToB产业观察</title>
-      <link>https://www.tmtpost.com/8238176.html</link>
-      <description>&lt;![CDATA[时空智能带火了卫星互联网，但安全仍是挑战丨ToB产业观察]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 11:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238176.html</guid>
+      <title>AI如此强大，但大众并没有真正拥有它</title>
+      <link>https://www.tmtpost.com/8239426.html</link>
+      <description>&lt;![CDATA[AI如此强大，但大众并没有真正拥有它]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:46:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239426.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件</title>
-      <link>https://www.tmtpost.com/8238548.html</link>
-      <description>&lt;![CDATA[【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 11:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238548.html</guid>
+      <title>马斯克转发的AI游戏，28岁辍学小哥7天收入近千万</title>
+      <link>https://www.tmtpost.com/8239630.html</link>
+      <description>&lt;![CDATA[马斯克转发的AI游戏，28岁辍学小哥7天收入近千万]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239630.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>字节收权：App工厂到了交权的时候</title>
-      <link>https://www.tmtpost.com/8237823.html</link>
-      <description>&lt;![CDATA[字节收权：App工厂到了交权的时候]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237823.html</guid>
+      <title>低空经济的深水区，资本开始押注“卖铲人”</title>
+      <link>https://www.tmtpost.com/8238945.html</link>
+      <description>&lt;![CDATA[低空经济的深水区，资本开始押注“卖铲人”]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238945.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？</title>
-      <link>https://www.tmtpost.com/8238373.html</link>
-      <description>&lt;![CDATA[被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238373.html</guid>
+      <title>从腾讯到吉利，估值剑指50亿美元，千问前核心人物林俊旸押注AI下一站</title>
+      <link>https://www.tmtpost.com/8239621.html</link>
+      <description>&lt;![CDATA[从腾讯到吉利，估值剑指50亿美元，千问前核心人物林俊旸押注AI下一站]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239621.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI没有攻破公钥密码，后量子迁移却提前了</title>
-      <link>https://www.tmtpost.com/8238095.html</link>
-      <description>&lt;![CDATA[AI没有攻破公钥密码，后量子迁移却提前了]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:31:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238095.html</guid>
+      <title>上市仅三个月，豆包手机下架智能体</title>
+      <link>https://www.tmtpost.com/8239906.html</link>
+      <description>&lt;![CDATA[上市仅三个月，豆包手机下架智能体]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239906.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>是时候对谷爱凌祛魅了</title>
-      <link>https://www.tmtpost.com/8238464.html</link>
-      <description>&lt;![CDATA[是时候对谷爱凌祛魅了]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:25:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238464.html</guid>
+      <title>NextFin Founder Jany Zhao Highlights AI's Transformative Power and Significance of Independent Thinking in AI Era</title>
+      <link>https://www.tmtpost.com/8239649.html</link>
+      <description>&lt;![CDATA[NextFin Founder Jany Zhao Highlights AI's Transformative Power and Significance of Independent Thinking in AI Era]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:03:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239649.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Edge AI Daily 早报（12月13日）</title>
-      <link>https://www.tmtpost.com/8238468.html</link>
-      <description>&lt;![CDATA[Edge AI Daily 早报（12月13日）]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 09:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238468.html</guid>
+      <title>从特色原料产业化，看贝泰妮的全链路源创研发叙事</title>
+      <link>https://www.tmtpost.com/8239253.html</link>
+      <description>&lt;![CDATA[从特色原料产业化，看贝泰妮的全链路源创研发叙事]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239253.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？</title>
-      <link>https://www.tmtpost.com/8238512.html</link>
-      <description>&lt;![CDATA[创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 07:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8238512.html</guid>
+      <title>测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团</title>
+      <link>https://www.tmtpost.com/8239333.html</link>
+      <description>&lt;![CDATA[测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239333.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京</title>
-      <link>https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&amp;utm_medium=article</guid>
+      <title>京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判</title>
+      <link>https://www.tmtpost.com/8239448.html</link>
+      <description>&lt;![CDATA[京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239448.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA</title>
-      <link>https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 13:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&amp;utm_medium=article</guid>
+      <title>中国机器狗，开始进入“重载时代”</title>
+      <link>https://www.tmtpost.com/8239508.html</link>
+      <description>&lt;![CDATA[中国机器狗，开始进入“重载时代”]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:18:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8239508.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京</title>
-      <link>https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&amp;utm_medium=article</guid>
+      <title>不抽帧、不上云，如何让多模态大模型实时看懂视频？</title>
+      <link>https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[不抽帧、不上云，如何让多模态大模型实时看懂视频？]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发</title>
-      <link>https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&amp;utm_medium=article</guid>
+      <title>谷歌开源 ABFS，助力大型 Git 仓库加速开发</title>
+      <link>https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[谷歌开源 ABFS，助力大型 Git 仓库加速开发]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>机密计算赋能智能体可信的技术探索与实践｜AICon北京</title>
-      <link>https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[机密计算赋能智能体可信的技术探索与实践｜AICon北京]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&amp;utm_medium=article</guid>
+      <title>Think Tasks, Not Tokens：重新思考 Agent 时代的云计算</title>
+      <link>https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[Think Tasks, Not Tokens：重新思考 Agent 时代的云计算]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库</title>
-      <link>https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&amp;utm_medium=article</guid>
+      <title>TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座</title>
+      <link>https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:21:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告</title>
-      <link>https://sspai.com/post/118271</link>
-      <description>&lt;![CDATA[我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 10:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/118271</guid>
+      <title>亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证</title>
+      <link>https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539154&amp;idx=1&amp;sn=b705e948bbde3a72579878882215d591</link>
-      <description>&lt;![CDATA[GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 09:09:00 GMT</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539154&amp;idx=1&amp;sn=b705e948bbde3a72579878882215d591</guid>
+      <title>从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京</title>
+      <link>https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向</title>
-      <link>http://www.geekpark.net/news/375295</link>
-      <description>&lt;![CDATA[华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向]]&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 08:21:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/375295</guid>
+      <title>90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段</title>
+      <link>https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 14:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关</title>
+      <link>https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%</title>
+      <link>https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性</title>
+      <link>https://www.infoq.cn/article/93P52WdjF6PLmiug7UN7?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/93P52WdjF6PLmiug7UN7?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京</title>
+      <link>https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口</title>
+      <link>https://www.infoq.cn/article/dLk1Qzx9RHGuRPyEK1Wj?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 11:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/dLk1Qzx9RHGuRPyEK1Wj?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路</title>
+      <link>https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 11:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意</title>
+      <link>https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 10:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工</title>
+      <link>https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 10:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京</title>
+      <link>https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&amp;utm_medium=article</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验</title>
+      <link>https://sspai.com/post/120661</link>
+      <description>&lt;![CDATA[从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 16:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120661</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感</title>
+      <link>https://sspai.com/post/120610</link>
+      <description>&lt;![CDATA[不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120610</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班</title>
+      <link>https://sspai.com/post/120643</link>
+      <description>&lt;![CDATA[派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班]]&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 07:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120643</guid>
       <category>Technology</category>
     </item>
   </channel>
