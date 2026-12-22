@@ -1,7 +1,92 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-21 12:35
+**最后更新时间**: 2026-12-22 03:41
+
+---
+
+## 🆕 最新更新 (2026-12-22 03:41)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.qbitai.com/2026/12/518584.html)
+**发布时间**: 2026-12-22 01:43
+
+#### [魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车](https://www.qbitai.com/2026/12/518576.html)
+**发布时间**: 2026-12-22 01:33
+
+#### [Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座](https://www.qbitai.com/2026/12/518477.html)
+**发布时间**: 2026-12-22 00:34
+
+#### [砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027](https://www.qbitai.com/2026/12/518444.html)
+**发布时间**: 2026-12-21 18:42
+
+#### [参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了](https://www.qbitai.com/2026/12/518393.html)
+**发布时间**: 2026-12-21 18:26
+
+#### [AI圈爆火的Coding Video，LibTV100积分一条无限玩](https://www.qbitai.com/2026/12/518369.html)
+**发布时间**: 2026-12-21 10:55
+
+#### [GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方](https://www.qbitai.com/2026/12/518337.html)
+**发布时间**: 2026-12-21 10:35
+
+#### [清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体](https://www.qbitai.com/2026/12/518311.html)
+**发布时间**: 2026-12-21 08:34
+
+#### [AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了](https://www.qbitai.com/2026/12/518294.html)
+**发布时间**: 2026-12-21 08:12
+
+#### [小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+](https://www.qbitai.com/2026/12/518289.html)
+**发布时间**: 2026-12-21 06:39
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)
+**发布时间**: 2026-12-21 21:20
+
+#### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/)
+**发布时间**: 2026-12-21 19:58
+
+#### [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-21 19:48
+
+#### [Introducing EFAv5: Nearly a decade of engineering on AWS Nitro](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/)
+**发布时间**: 2026-12-21 19:01
+
+#### [Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift](https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/)
+**发布时间**: 2026-12-21 19:00
+
+#### [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/)
+**发布时间**: 2026-12-21 18:57
+
+#### [Open source local AI for text, speech, and LLMs with memory on macOS](https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/)
+**发布时间**: 2026-12-21 18:55
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体](https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html)
+**发布时间**: 2026-12-21 19:15
+
+#### [九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”](https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html)
+**发布时间**: 2026-12-21 19:11
+
+#### [零下40℃见真章，启境双智能旗舰驰骋漠河](https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html)
+**发布时间**: 2026-12-21 18:51
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+**发布时间**: 2026-12-21 18:12
+
+#### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+**发布时间**: 2026-12-21 17:08
+
+### 📰 来源: [BAIR Blog](https://bair.berkeley.edu/blog/feed.xml)
+
+#### [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+**发布时间**: 2026-12-21 13:30
+
+#### [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)
+**发布时间**: 2026-12-21 12:54
 
 ---
 
