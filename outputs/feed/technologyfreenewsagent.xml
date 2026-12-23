@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 23 Dec 2026 03:06:00 GMT</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 03:06:43 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 12:15:00 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:15:26 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,99 +14,803 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Uber 如何验证智能体技能能否提升效果</title>
-      <link>https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[Uber 如何验证智能体技能能否提升效果]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&amp;utm_medium=article</guid>
+      <title>当下谁还在赚钱？</title>
+      <link>https://www.huxiu.com/article/4916094.html?f=rss</link>
+      <description>&lt;![CDATA[当下谁还在赚钱？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 20:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916094.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>.NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件</title>
-      <link>https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[.NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&amp;utm_medium=article</guid>
+      <title>英伟达，今年豪掷700亿美元押注AI行业</title>
+      <link>https://www.huxiu.com/article/4916298.html?f=rss</link>
+      <description>&lt;![CDATA[英伟达，今年豪掷700亿美元押注AI行业]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916298.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>DeepSeek即将收费，小白一个月顶多花几块钱</title>
-      <link>https://www.tmtpost.com/8249035.html</link>
-      <description>&lt;![CDATA[DeepSeek即将收费，小白一个月顶多花几块钱]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249035.html</guid>
+      <title>开瓶率在涨，经销商打款却在降，白酒这场“开瓶之战”含金量几何？</title>
+      <link>https://www.huxiu.com/article/4916296.html?f=rss</link>
+      <description>&lt;![CDATA[开瓶率在涨，经销商打款却在降，白酒这场“开瓶之战”含金量几何？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916296.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2027年，世界经济的下一笔生意在哪里？</title>
-      <link>https://www.tmtpost.com/8249869.html</link>
-      <description>&lt;![CDATA[2027年，世界经济的下一笔生意在哪里？]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249869.html</guid>
+      <title>郎咸朋要“魔改”新石器？</title>
+      <link>https://www.huxiu.com/article/4916295.html?f=rss</link>
+      <description>&lt;![CDATA[郎咸朋要“魔改”新石器？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916295.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>FDA抛出安全顾虑拖累SharkNinja，或是买入窗口</title>
-      <link>https://www.tmtpost.com/8250069.html</link>
-      <description>&lt;![CDATA[FDA抛出安全顾虑拖累SharkNinja，或是买入窗口]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8250069.html</guid>
+      <title>今晚9:30，美联储最青睐通胀指标出炉</title>
+      <link>https://www.huxiu.com/article/4916294.html?f=rss</link>
+      <description>&lt;![CDATA[今晚9:30，美联储最青睐通胀指标出炉]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916294.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>花旗2027股票名单：Meta、亚马逊，还有意料之外的标的</title>
-      <link>https://www.tmtpost.com/8250067.html</link>
-      <description>&lt;![CDATA[花旗2027股票名单：Meta、亚马逊，还有意料之外的标的]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8250067.html</guid>
+      <title>动物毒理一票否决，一款中国BD出海新药全球停止研发</title>
+      <link>https://www.huxiu.com/article/4916293.html?f=rss</link>
+      <description>&lt;![CDATA[动物毒理一票否决，一款中国BD出海新药全球停止研发]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916293.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底</title>
-      <link>https://www.tmtpost.com/8246333.html</link>
-      <description>&lt;![CDATA[2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8246333.html</guid>
+      <title>2600万美元融资，日活突破3000万：千万下载的“抖音版Roblox”玩转各大IP？</title>
+      <link>https://www.huxiu.com/article/4916292.html?f=rss</link>
+      <description>&lt;![CDATA[2600万美元融资，日活突破3000万：千万下载的“抖音版Roblox”玩转各大IP？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:46:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916292.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Edge AI Daily 早报（12月23日）</title>
-      <link>https://www.tmtpost.com/8249992.html</link>
-      <description>&lt;![CDATA[Edge AI Daily 早报（12月23日）]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 08:21:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249992.html</guid>
+      <title>厌倦AI的欧美人，要给中国硬件老板清虚火了</title>
+      <link>https://www.huxiu.com/article/4916275.html?f=rss</link>
+      <description>&lt;![CDATA[厌倦AI的欧美人，要给中国硬件老板清虚火了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916275.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛</title>
-      <link>https://www.tmtpost.com/8249856.html</link>
-      <description>&lt;![CDATA[【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 07:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249856.html</guid>
+      <title>当最先进的智能不再向所有人出售</title>
+      <link>https://www.huxiu.com/article/4916290.html?f=rss</link>
+      <description>&lt;![CDATA[当最先进的智能不再向所有人出售]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916290.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事</title>
-      <link>https://www.tmtpost.com/8249666.html</link>
-      <description>&lt;![CDATA[心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 21:24:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249666.html</guid>
+      <title>排队到凌晨1点，潮汕新的“排队王”，竟然是一家猪肉火锅？</title>
+      <link>https://www.huxiu.com/article/4916289.html?f=rss</link>
+      <description>&lt;![CDATA[排队到凌晨1点，潮汕新的“排队王”，竟然是一家猪肉火锅？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916289.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知</title>
-      <link>https://www.tmtpost.com/8249679.html</link>
-      <description>&lt;![CDATA[中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 20:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249679.html</guid>
+      <title>“光伏组件第一股”，锁定退市</title>
+      <link>https://www.huxiu.com/article/4916285.html?f=rss</link>
+      <description>&lt;![CDATA[“光伏组件第一股”，锁定退市]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:28:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916285.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：《塞尔达传说》真人电影预告公布等</title>
-      <link>https://sspai.com/post/121293</link>
-      <description>&lt;![CDATA[派早报：《塞尔达传说》真人电影预告公布等]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 08:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121293</guid>
+      <title>让ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命</title>
+      <link>https://www.huxiu.com/article/4916284.html?f=rss</link>
+      <description>&lt;![CDATA[让ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916284.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>美国迈出关键一步，所有人出生就送股票，是好事么?</title>
+      <link>https://www.huxiu.com/article/4916280.html?f=rss</link>
+      <description>&lt;![CDATA[美国迈出关键一步，所有人出生就送股票，是好事么?]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916280.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>海外资金突发涌入，发生了什么？</title>
+      <link>https://www.huxiu.com/article/4916279.html?f=rss</link>
+      <description>&lt;![CDATA[海外资金突发涌入，发生了什么？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:21:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916279.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>孟洪波：零售是如何抢走餐厅生意的？</title>
+      <link>https://www.huxiu.com/article/4916276.html?f=rss</link>
+      <description>&lt;![CDATA[孟洪波：零售是如何抢走餐厅生意的？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916276.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>零成本的“情绪急救”小技巧，只需10秒</title>
+      <link>https://www.huxiu.com/article/4916274.html?f=rss</link>
+      <description>&lt;![CDATA[零成本的“情绪急救”小技巧，只需10秒]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916274.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>OpenAI道德案已结，AI 门阀时代开场</title>
+      <link>https://www.huxiu.com/article/4916269.html?f=rss</link>
+      <description>&lt;![CDATA[OpenAI道德案已结，AI 门阀时代开场]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916269.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>被北京税务公开喊话，为何找到了潘石屹却找不到张欣，他俩到底欠了多少税？</title>
+      <link>https://www.huxiu.com/article/4916272.html?f=rss</link>
+      <description>&lt;![CDATA[被北京税务公开喊话，为何找到了潘石屹却找不到张欣，他俩到底欠了多少税？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916272.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？</title>
+      <link>https://www.huxiu.com/article/4916270.html?f=rss</link>
+      <description>&lt;![CDATA[Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:04:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916270.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>AI数据中心也开始爆雷？4600亿项目缺钱停工</title>
+      <link>https://www.huxiu.com/article/4916268.html?f=rss</link>
+      <description>&lt;![CDATA[AI数据中心也开始爆雷？4600亿项目缺钱停工]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:03:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916268.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>订单暴增15倍，逆势加仓，“钠电之都”竞逐战打响</title>
+      <link>https://www.huxiu.com/article/4916267.html?f=rss</link>
+      <description>&lt;![CDATA[订单暴增15倍，逆势加仓，“钠电之都”竞逐战打响]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916267.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>中国半导体协会“不再抱有任何幻想”，形势究竟严峻到了什么程度？</title>
+      <link>https://www.huxiu.com/article/4916266.html?f=rss</link>
+      <description>&lt;![CDATA[中国半导体协会“不再抱有任何幻想”，形势究竟严峻到了什么程度？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916266.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>虎头局，重开一把还有没有搞头？</title>
+      <link>https://www.huxiu.com/article/4916262.html?f=rss</link>
+      <description>&lt;![CDATA[虎头局，重开一把还有没有搞头？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:45:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916262.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>雪场的美女陪滑，到底在陪什么？</title>
+      <link>https://www.huxiu.com/article/4916240.html?f=rss</link>
+      <description>&lt;![CDATA[雪场的美女陪滑，到底在陪什么？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916240.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>The Unscalable：那些无法被AI加速的东西</title>
+      <link>https://www.huxiu.com/article/4916241.html?f=rss</link>
+      <description>&lt;![CDATA[The Unscalable：那些无法被AI加速的东西]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916241.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>售价6000多元的裤子检测不合格，Moncler如何支撑奢侈溢价？</title>
+      <link>https://www.huxiu.com/article/4916258.html?f=rss</link>
+      <description>&lt;![CDATA[售价6000多元的裤子检测不合格，Moncler如何支撑奢侈溢价？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916258.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>AI时代的生存之道已经写在《道德经》里了？</title>
+      <link>https://www.huxiu.com/article/4916255.html?f=rss</link>
+      <description>&lt;![CDATA[AI时代的生存之道已经写在《道德经》里了？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:21:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916255.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>太盟单伟建，又有新猎物</title>
+      <link>https://www.huxiu.com/article/4916254.html?f=rss</link>
+      <description>&lt;![CDATA[太盟单伟建，又有新猎物]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:18:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916254.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>又一个“洋咖啡”要卖了，恐怕比星巴克中国难卖得多</title>
+      <link>https://www.huxiu.com/article/4916252.html?f=rss</link>
+      <description>&lt;![CDATA[又一个“洋咖啡”要卖了，恐怕比星巴克中国难卖得多]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916252.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>蚂蚁小米押注POS机设备商，沾光物理AI涨超10倍</title>
+      <link>https://www.huxiu.com/article/4916250.html?f=rss</link>
+      <description>&lt;![CDATA[蚂蚁小米押注POS机设备商，沾光物理AI涨超10倍]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:11:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916250.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>快过年了，红米再出超大杯</title>
+      <link>https://www.huxiu.com/article/4916247.html?f=rss</link>
+      <description>&lt;![CDATA[快过年了，红米再出超大杯]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916247.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>北大教授不如夜店男模？</title>
+      <link>https://www.huxiu.com/article/4916244.html?f=rss</link>
+      <description>&lt;![CDATA[北大教授不如夜店男模？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:03:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916244.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>暴跌82%，蒸发950亿。押对所有风口却全踩空？百度为何越来越垃？</title>
+      <link>https://www.huxiu.com/article/4915867.html?f=rss</link>
+      <description>&lt;![CDATA[暴跌82%，蒸发950亿。押对所有风口却全踩空？百度为何越来越垃？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4915867.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>LV在华销售额或骤降23%，母公司全面检讨中国经营策略</title>
+      <link>https://www.huxiu.com/article/4916239.html?f=rss</link>
+      <description>&lt;![CDATA[LV在华销售额或骤降23%，母公司全面检讨中国经营策略]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916239.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>华尔街“狼王”，250亿美元身家缩水94%</title>
+      <link>https://www.huxiu.com/article/4916238.html?f=rss</link>
+      <description>&lt;![CDATA[华尔街“狼王”，250亿美元身家缩水94%]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916238.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>京东注资后，追觅的几个当务之急</title>
+      <link>https://www.huxiu.com/article/4916236.html?f=rss</link>
+      <description>&lt;![CDATA[京东注资后，追觅的几个当务之急]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916236.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>日本强力加息后，第一批受害人倒下了</title>
+      <link>https://www.huxiu.com/article/4916235.html?f=rss</link>
+      <description>&lt;![CDATA[日本强力加息后，第一批受害人倒下了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916235.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>复盘2026中国零售：行业加速出清，靠什么破局？</title>
+      <link>https://www.huxiu.com/article/4916232.html?f=rss</link>
+      <description>&lt;![CDATA[复盘2026中国零售：行业加速出清，靠什么破局？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:45:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916232.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>冷静点，GPT-Ada反而让这些具身公司更值钱了</title>
+      <link>https://www.huxiu.com/article/4916228.html?f=rss</link>
+      <description>&lt;![CDATA[冷静点，GPT-Ada反而让这些具身公司更值钱了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916228.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>君亭酒店二度易主告吹</title>
+      <link>https://www.huxiu.com/article/4916229.html?f=rss</link>
+      <description>&lt;![CDATA[君亭酒店二度易主告吹]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916229.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>90岁“狼王”，败光245亿美元</title>
+      <link>https://www.huxiu.com/article/4916227.html?f=rss</link>
+      <description>&lt;![CDATA[90岁“狼王”，败光245亿美元]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916227.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>2026年网络热词盘点</title>
+      <link>https://www.huxiu.com/article/4916225.html?f=rss</link>
+      <description>&lt;![CDATA[2026年网络热词盘点]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916225.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫</title>
+      <link>https://www.huxiu.com/article/4916223.html?f=rss</link>
+      <description>&lt;![CDATA[赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:28:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916223.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>那些消失的短剧演员去哪了？</title>
+      <link>https://www.huxiu.com/article/4916221.html?f=rss</link>
+      <description>&lt;![CDATA[那些消失的短剧演员去哪了？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916221.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>珠海万达商管+印力集团，太盟要拼出一个商业帝国？</title>
+      <link>https://www.huxiu.com/article/4916219.html?f=rss</link>
+      <description>&lt;![CDATA[珠海万达商管+印力集团，太盟要拼出一个商业帝国？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:19:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916219.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>京东30亿救追觅：钱有了，生产还没恢复</title>
+      <link>https://www.huxiu.com/article/4916218.html?f=rss</link>
+      <description>&lt;![CDATA[京东30亿救追觅：钱有了，生产还没恢复]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916218.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>上海出租车新规落地，行业尝试重新找回平衡点</title>
+      <link>https://www.huxiu.com/article/4916217.html?f=rss</link>
+      <description>&lt;![CDATA[上海出租车新规落地，行业尝试重新找回平衡点]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916217.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>谁在花上万元，买铜马和铜关公？</title>
+      <link>https://www.huxiu.com/article/4916213.html?f=rss</link>
+      <description>&lt;![CDATA[谁在花上万元，买铜马和铜关公？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916213.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>终身合同说断就断，耐克看人下菜碟？</title>
+      <link>https://www.huxiu.com/article/4916212.html?f=rss</link>
+      <description>&lt;![CDATA[终身合同说断就断，耐克看人下菜碟？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916212.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>今年的天气预报，也是一份物价预告</title>
+      <link>https://www.huxiu.com/article/4915330.html?f=rss</link>
+      <description>&lt;![CDATA[今年的天气预报，也是一份物价预告]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4915330.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>酒店品牌越来越多，谁来接住它们？</title>
+      <link>https://www.huxiu.com/article/4916204.html?f=rss</link>
+      <description>&lt;![CDATA[酒店品牌越来越多，谁来接住它们？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:02:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916204.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>算力越贵，大厂CEO越像CFO</title>
+      <link>https://www.huxiu.com/article/4916200.html?f=rss</link>
+      <description>&lt;![CDATA[算力越贵，大厂CEO越像CFO]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916200.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>2026基金新面孔：一级市场流行一人VC</title>
+      <link>https://www.huxiu.com/article/4916201.html?f=rss</link>
+      <description>&lt;![CDATA[2026基金新面孔：一级市场流行一人VC]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:55:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916201.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>快递车闯入两条机场跑道</title>
+      <link>https://www.huxiu.com/article/4916199.html?f=rss</link>
+      <description>&lt;![CDATA[快递车闯入两条机场跑道]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:50:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916199.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>伦敦博物馆开门迎客，老牌肉市街区迎来大改造</title>
+      <link>https://www.huxiu.com/article/4916196.html?f=rss</link>
+      <description>&lt;![CDATA[伦敦博物馆开门迎客，老牌肉市街区迎来大改造]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916196.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>别再抱幻想：美国新法案把半导体设备&quot;售后&quot;也写进了许可</title>
+      <link>https://www.huxiu.com/article/4916193.html?f=rss</link>
+      <description>&lt;![CDATA[别再抱幻想：美国新法案把半导体设备&quot;售后&quot;也写进了许可]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916193.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>卖胶卷、卖复印机的，也成了网安概念股</title>
+      <link>https://www.huxiu.com/article/4916191.html?f=rss</link>
+      <description>&lt;![CDATA[卖胶卷、卖复印机的，也成了网安概念股]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916191.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>DeepSeek开到1000万招人</title>
+      <link>https://www.huxiu.com/article/4916184.html?f=rss</link>
+      <description>&lt;![CDATA[DeepSeek开到1000万招人]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916184.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>中国人最大的问题，就是太会吃苦了</title>
+      <link>https://www.huxiu.com/article/4916181.html?f=rss</link>
+      <description>&lt;![CDATA[中国人最大的问题，就是太会吃苦了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916181.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Kimi降价，AI生意变了</title>
+      <link>https://www.huxiu.com/article/4916175.html?f=rss</link>
+      <description>&lt;![CDATA[Kimi降价，AI生意变了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916175.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>美团交给“小美”？</title>
+      <link>https://www.huxiu.com/article/4916176.html?f=rss</link>
+      <description>&lt;![CDATA[美团交给“小美”？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916176.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>小鹏不只想卖车</title>
+      <link>https://www.huxiu.com/article/4916174.html?f=rss</link>
+      <description>&lt;![CDATA[小鹏不只想卖车]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916174.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>美团买下麦芽田，为什么还要让它继续做竞争对手？</title>
+      <link>https://www.huxiu.com/article/4916172.html?f=rss</link>
+      <description>&lt;![CDATA[美团买下麦芽田，为什么还要让它继续做竞争对手？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916172.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了</title>
+      <link>https://www.huxiu.com/article/4916170.html?f=rss</link>
+      <description>&lt;![CDATA[GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916170.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>国产车杀疯了，39个海外市场反超日系，新能源换道掀翻旧王</title>
+      <link>https://www.huxiu.com/article/4915762.html?f=rss</link>
+      <description>&lt;![CDATA[国产车杀疯了，39个海外市场反超日系，新能源换道掀翻旧王]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:41:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4915762.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>英伟达与黄仁勋的风雨沉浮30年（下）</title>
+      <link>https://www.huxiu.com/article/4914179.html?f=rss</link>
+      <description>&lt;![CDATA[英伟达与黄仁勋的风雨沉浮30年（下）]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4914179.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Figure 的400台机器人，正在验证具身智能的规模化学习</title>
+      <link>https://www.huxiu.com/article/4916168.html?f=rss</link>
+      <description>&lt;![CDATA[Figure 的400台机器人，正在验证具身智能的规模化学习]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916168.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>人类忙着“大睡”，机器人忙着上班</title>
+      <link>https://www.huxiu.com/article/4916167.html?f=rss</link>
+      <description>&lt;![CDATA[人类忙着“大睡”，机器人忙着上班]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916167.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>泡泡玛特在美国，越卖不动越开店？</title>
+      <link>https://www.huxiu.com/article/4916164.html?f=rss</link>
+      <description>&lt;![CDATA[泡泡玛特在美国，越卖不动越开店？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916164.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>跨界掌舵寿险，香港特首长子李文龙如何管好2000亿负债表？</title>
+      <link>https://www.huxiu.com/article/4916165.html?f=rss</link>
+      <description>&lt;![CDATA[跨界掌舵寿险，香港特首长子李文龙如何管好2000亿负债表？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916165.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>当科技巨头重新给教育软件定价</title>
+      <link>https://www.huxiu.com/article/4916162.html?f=rss</link>
+      <description>&lt;![CDATA[当科技巨头重新给教育软件定价]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916162.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>英特尔拿下200万颗承诺，交货排四年</title>
+      <link>https://www.huxiu.com/article/4916158.html?f=rss</link>
+      <description>&lt;![CDATA[英特尔拿下200万颗承诺，交货排四年]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916158.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>海外短剧越拍越短，国内短剧越拍越长</title>
+      <link>https://www.huxiu.com/article/4916139.html?f=rss</link>
+      <description>&lt;![CDATA[海外短剧越拍越短，国内短剧越拍越长]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916139.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>八年缩水超八成，证券经纪人退潮</title>
+      <link>https://www.huxiu.com/article/4916156.html?f=rss</link>
+      <description>&lt;![CDATA[八年缩水超八成，证券经纪人退潮]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916156.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>AI抹平了信息差，科技投资到底靠什么获得超额利润？</title>
+      <link>https://www.huxiu.com/article/4916154.html?f=rss</link>
+      <description>&lt;![CDATA[AI抹平了信息差，科技投资到底靠什么获得超额利润？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916154.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>硅谷六十年：迷幻药、灵媒与人工智能</title>
+      <link>https://www.huxiu.com/article/4916153.html?f=rss</link>
+      <description>&lt;![CDATA[硅谷六十年：迷幻药、灵媒与人工智能]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:50:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916153.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>越南初印象：年轻、吵闹、草莽向上</title>
+      <link>https://www.huxiu.com/article/4916147.html?f=rss</link>
+      <description>&lt;![CDATA[越南初印象：年轻、吵闹、草莽向上]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916147.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>成本几毛钱、卖出20亿片，今年最看不懂的时尚单品是痘痘贴</title>
+      <link>https://www.huxiu.com/article/4916145.html?f=rss</link>
+      <description>&lt;![CDATA[成本几毛钱、卖出20亿片，今年最看不懂的时尚单品是痘痘贴]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:29:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916145.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了</title>
+      <link>https://www.huxiu.com/article/4916142.html?f=rss</link>
+      <description>&lt;![CDATA[Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916142.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>化债需要良好的宏观环境</title>
+      <link>https://www.huxiu.com/article/4916138.html?f=rss</link>
+      <description>&lt;![CDATA[化债需要良好的宏观环境]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:04:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916138.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>绝味鸭脖，曾经的卤味一哥，如今为啥卖不动了？</title>
+      <link>https://www.huxiu.com/article/4915884.html?f=rss</link>
+      <description>&lt;![CDATA[绝味鸭脖，曾经的卤味一哥，如今为啥卖不动了？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4915884.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>下一个AI风口：网络安全</title>
+      <link>https://www.huxiu.com/article/4916134.html?f=rss</link>
+      <description>&lt;![CDATA[下一个AI风口：网络安全]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916134.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>“梭哈”之后：AI消费硬件的魔幻一年</title>
+      <link>https://www.huxiu.com/article/4916115.html?f=rss</link>
+      <description>&lt;![CDATA[“梭哈”之后：AI消费硬件的魔幻一年]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916115.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>Chanel正在告别传统高级时装屋</title>
+      <link>https://www.huxiu.com/article/4916130.html?f=rss</link>
+      <description>&lt;![CDATA[Chanel正在告别传统高级时装屋]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916130.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>中国半导体产业不再抱幻想：与其等黑夜过去，不如把灯火点亮</title>
+      <link>https://www.huxiu.com/article/4916127.html?f=rss</link>
+      <description>&lt;![CDATA[中国半导体产业不再抱幻想：与其等黑夜过去，不如把灯火点亮]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916127.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”</title>
+      <link>https://www.huxiu.com/article/4916123.html?f=rss</link>
+      <description>&lt;![CDATA[中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916123.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>少云：AI不是太快了，而是还不够快</title>
+      <link>https://www.huxiu.com/article/4916122.html?f=rss</link>
+      <description>&lt;![CDATA[少云：AI不是太快了，而是还不够快]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916122.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>AI 把BSD猜想证明出来了？缺一个能担责的签名</title>
+      <link>https://www.huxiu.com/article/4916121.html?f=rss</link>
+      <description>&lt;![CDATA[AI 把BSD猜想证明出来了？缺一个能担责的签名]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916121.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>同事离职后，我才知道自己的工资有多低。</title>
+      <link>https://www.huxiu.com/article/4916120.html?f=rss</link>
+      <description>&lt;![CDATA[同事离职后，我才知道自己的工资有多低。]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916120.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>宽基ETF，连续14天净流入</title>
+      <link>https://www.huxiu.com/article/4916118.html?f=rss</link>
+      <description>&lt;![CDATA[宽基ETF，连续14天净流入]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916118.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>10天涨粉近700万，街拍赛道又一次成了爆款制造机？</title>
+      <link>https://www.huxiu.com/article/4916117.html?f=rss</link>
+      <description>&lt;![CDATA[10天涨粉近700万，街拍赛道又一次成了爆款制造机？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:46:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916117.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>硅谷AI 精英，正在排队找女巫算命</title>
+      <link>https://www.huxiu.com/article/4916116.html?f=rss</link>
+      <description>&lt;![CDATA[硅谷AI 精英，正在排队找女巫算命]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916116.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>荣耀，一家让人觉得陌生的公司</title>
+      <link>https://www.huxiu.com/article/4916114.html?f=rss</link>
+      <description>&lt;![CDATA[荣耀，一家让人觉得陌生的公司]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916114.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>特朗普：已收到芯片管制法案，将谨慎审阅</title>
+      <link>https://www.huxiu.com/article/4916113.html?f=rss</link>
+      <description>&lt;![CDATA[特朗普：已收到芯片管制法案，将谨慎审阅]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916113.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>刘强东出手了，俞浩肯收手吗？</title>
+      <link>https://www.huxiu.com/article/4916112.html?f=rss</link>
+      <description>&lt;![CDATA[刘强东出手了，俞浩肯收手吗？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916112.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>医保改革如何兼顾群众用药保障与医药创新？</title>
+      <link>https://www.huxiu.com/article/4916110.html?f=rss</link>
+      <description>&lt;![CDATA[医保改革如何兼顾群众用药保障与医药创新？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916110.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>京东注资追觅，强东哥决定帮小弟俞浩一把</title>
+      <link>https://www.huxiu.com/article/4916108.html?f=rss</link>
+      <description>&lt;![CDATA[京东注资追觅，强东哥决定帮小弟俞浩一把]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916108.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>抽一次血能查数十种癌症，FDA批准“滴血验癌”</title>
+      <link>https://www.huxiu.com/article/4916107.html?f=rss</link>
+      <description>&lt;![CDATA[抽一次血能查数十种癌症，FDA批准“滴血验癌”]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916107.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>头部机构“喜好”变了</title>
+      <link>https://www.huxiu.com/article/4916105.html?f=rss</link>
+      <description>&lt;![CDATA[头部机构“喜好”变了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:19:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916105.html?f=rss</guid>
+      <category>Technology</category>
+    </item>
+    <item>
+      <title>智驾收费了，车主们不打算让车企的2027年好过？</title>
+      <link>https://www.huxiu.com/article/4916103.html?f=rss</link>
+      <description>&lt;![CDATA[智驾收费了，车主们不打算让车企的2027年好过？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916103.html?f=rss</guid>
       <category>Technology</category>
     </item>
   </channel>
