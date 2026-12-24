@@ -1,7 +1,60 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-23 12:15
+**最后更新时间**: 2026-12-24 03:01
+
+---
+
+## 🆕 最新更新 (2026-12-24 03:01)
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-24 01:38
+
+#### [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
+**发布时间**: 2026-12-23 23:54
+
+#### [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
+**发布时间**: 2026-12-23 21:52
+
+#### [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
+**发布时间**: 2026-12-23 16:21
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/)
+**发布时间**: 2026-12-23 15:21
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来](https://www.qbitai.com/2026/12/519073.html)
+**发布时间**: 2026-12-23 14:10
+
+#### [物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代](https://www.qbitai.com/2026/12/519067.html)
+**发布时间**: 2026-12-23 10:32
+
+#### [WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点](https://www.qbitai.com/2026/12/519046.html)
+**发布时间**: 2026-12-23 06:35
+
+#### [李开复被问到「大睡理论」：有些公司睡一觉确实没了](https://www.qbitai.com/2026/12/519021.html)
+**发布时间**: 2026-12-23 05:52
+
+#### [英伟达物理仿真引擎底层，塞进了一位中国「冠军」](https://www.qbitai.com/2026/12/518985.html)
+**发布时间**: 2026-12-23 05:39
+
+#### [AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra](https://www.qbitai.com/2026/12/518952.html)
+**发布时间**: 2026-12-23 05:21
+
+#### [西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可](https://www.qbitai.com/2026/12/518946.html)
+**发布时间**: 2026-12-23 04:53
+
+#### [摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存](https://www.qbitai.com/2026/12/518942.html)
+**发布时间**: 2026-12-23 04:46
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Samuel Madden named head of the Department of Electrical Engineering and Computer Science](https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223)
+**发布时间**: 2026-12-23 09:40
 
 ---
 
