@@ -1,7 +1,51 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-28 13:54
+**最后更新时间**: 2026-12-29 13:18
+
+---
+
+## 🆕 最新更新 (2026-12-29 13:18)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重](https://www.qbitai.com/2026/12/520025.html)
+**发布时间**: 2026-12-29 06:47
+
+#### [用iPhone直接开发App，OpenAI新功能把Mac省了](https://www.qbitai.com/2026/12/520014.html)
+**发布时间**: 2026-12-29 04:56
+
+#### [RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！](https://www.qbitai.com/2026/12/519999.html)
+**发布时间**: 2026-12-29 03:17
+
+#### [DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代](https://www.qbitai.com/2026/12/519988.html)
+**发布时间**: 2026-12-29 02:51
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-29日刊](https://hex2077.dev/docs/2026-12/2026-12-29/)
+**发布时间**: 2026-12-29 04:25
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon](https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/)
+**发布时间**: 2026-12-29 03:48
+
+#### [What Is a Token Factory? How It Works, Costs and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/)
+**发布时间**: 2026-12-28 21:47
+
+#### [What Is MCP? How It Works, What It Costs and Where It Fails](https://www.marktechpost.com/2026/12/28/what-is-mcp/)
+**发布时间**: 2026-12-28 16:51
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-28 18:05
+
+#### [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)
+**发布时间**: 2026-12-28 17:08
+
+#### [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/)
+**发布时间**: 2026-12-28 16:30
 
 ---
 
