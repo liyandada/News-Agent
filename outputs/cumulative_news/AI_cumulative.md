@@ -1,7 +1,55 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-29 13:18
+**最后更新时间**: 2026-12-30 12:32
+
+---
+
+## 🆕 最新更新 (2026-12-30 12:32)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [What Is an Agent Harness? How It Works, What It Costs and Where It Fails](https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/)
+**发布时间**: 2026-12-30 10:56
+
+#### [Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing](https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/)
+**发布时间**: 2026-12-30 10:43
+
+#### [Telegram Releases TinyASR, a 34 MB Speech Recognition Model](https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/)
+**发布时间**: 2026-12-29 22:26
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)
+**发布时间**: 2026-12-30 10:13
+
+#### [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
+**发布时间**: 2026-12-30 08:09
+
+#### [小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型](https://www.qbitai.com/2026/12/520099.html)
+**发布时间**: 2026-12-30 07:52
+
+#### [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html)
+**发布时间**: 2026-12-30 06:13
+
+#### [阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一](https://www.qbitai.com/2026/12/520085.html)
+**发布时间**: 2026-12-30 06:06
+
+#### [周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系](https://www.qbitai.com/2026/12/520070.html)
+**发布时间**: 2026-12-29 09:43
+
+#### [A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密](https://www.qbitai.com/2026/12/520049.html)
+**发布时间**: 2026-12-29 09:20
+
+#### [OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码](https://www.qbitai.com/2026/12/520043.html)
+**发布时间**: 2026-12-29 07:58
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
+**发布时间**: 2026-12-29 16:52
+
+#### [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-29 16:50
 
 ---
 
