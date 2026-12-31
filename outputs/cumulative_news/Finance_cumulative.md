@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-30 12:33
+**最后更新时间**: 2026-12-31 03:25
+
+---
+
+## 🆕 最新更新 (2026-12-31 03:25)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 02:00
+
+#### [My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 01:45
+
+#### [Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way](https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 00:22
+
+#### [Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’](https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 22:42
+
+#### [Stocks got cheaper in 2026 without falling. But don’t get too excited yet.](https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 20:21
+
+#### [Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says](https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 20:11
+
+#### [Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 19:42
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [US urges companies to accelerate efforts to upgrade encryption](https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 22:27
+
+#### [US stocks slip after Fed minutes hint at further rate rises](https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 21:14
+
+#### [Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’](https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 15:36
+
+#### [US strikes won’t deliver a brighter future for Cuba](https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde)
+**发布时间**: 2026-12-30 15:28
+
+#### [Oil shocks, AI jitters and a crypto crash — 2026 in charts](https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 15:27
+
+#### [China advanced options to assault Taiwan, says Pentagon](https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 15:16
+
+#### [George Soros gives Open Society Foundations control of family office](https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 14:00
+
+#### [OpenAI Foundation beats time target for $1bn grant commitments](https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
 
 ---
 

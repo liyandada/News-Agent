@@ -1,7 +1,40 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-30 12:32
+**最后更新时间**: 2026-12-31 03:25
+
+---
+
+## 🆕 最新更新 (2026-12-31 03:25)
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
+**发布时间**: 2026-12-30 23:30
+
+#### [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-30 19:26
+
+#### [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
+**发布时间**: 2026-12-30 16:32
+
+#### [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)
+**发布时间**: 2026-12-30 16:30
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [15 Best Agent Harnesses Compared: Same Model, Different Bill](https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/)
+**发布时间**: 2026-12-30 22:40
+
+#### [Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents](https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/)
+**发布时间**: 2026-12-30 18:15
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [这款空间相机抢先打入硅谷供应链，数据荒有解了！](https://www.qbitai.com/2026/12/520243.html)
+**发布时间**: 2026-12-30 13:32
+
+#### [国产GPU高光时刻：这片晶圆，纯国产的！](https://www.qbitai.com/2026/12/520127.html)
+**发布时间**: 2026-12-30 11:51
 
 ---
 

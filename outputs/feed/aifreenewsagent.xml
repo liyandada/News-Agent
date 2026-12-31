@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 30 Dec 2026 12:32:00 GMT</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 12:33:57 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 03:25:00 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:25:53 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,59 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>What Is an Agent Harness? How It Works, What It Costs and Where It Fails</title>
-      <link>https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/</link>
-      <description>&lt;![CDATA[What Is an Agent Harness? How It Works, What It Costs and Where It Fails]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 10:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/</guid>
+      <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</link>
+      <description>&lt;![CDATA[Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 23:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing</title>
-      <link>https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/</link>
-      <description>&lt;![CDATA[Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 10:43:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/</guid>
+      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
+      <description>&lt;![CDATA[How Senpex built a logistics MCP server on Amazon Bedrock AgentCore]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 19:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Telegram Releases TinyASR, a 34 MB Speech Recognition Model</title>
-      <link>https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</link>
-      <description>&lt;![CDATA[Telegram Releases TinyASR, a 34 MB Speech Recognition Model]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 22:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</guid>
+      <title>Dropbox transforms product launch process with AWS Quick</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</link>
+      <description>&lt;![CDATA[Dropbox transforms product launch process with AWS Quick]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 16:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
-      <link>https://www.qbitai.com/2026/12/520116.html</link>
-      <description>&lt;![CDATA[元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 10:13:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520116.html</guid>
+      <title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</link>
+      <description>&lt;![CDATA[From first sign-in to working app: AWS Quick User Group – Bengaluru]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 16:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</title>
-      <link>https://www.qbitai.com/2026/12/520106.html</link>
-      <description>&lt;![CDATA[高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 08:09:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520106.html</guid>
+      <title>15 Best Agent Harnesses Compared: Same Model, Different Bill</title>
+      <link>https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</link>
+      <description>&lt;![CDATA[15 Best Agent Harnesses Compared: Same Model, Different Bill]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 22:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
-      <link>https://www.qbitai.com/2026/12/520099.html</link>
-      <description>&lt;![CDATA[小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 07:52:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520099.html</guid>
+      <title>Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents</title>
+      <link>https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</link>
+      <description>&lt;![CDATA[Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 18:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</title>
-      <link>https://www.qbitai.com/2026/12/520088.html</link>
-      <description>&lt;![CDATA[B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 06:13:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520088.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
-      <link>https://www.qbitai.com/2026/12/520085.html</link>
-      <description>&lt;![CDATA[阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 06:06:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520085.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Reuse Layer: What compounds when AI engineers leave the room</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</link>
-      <description>&lt;![CDATA[Reuse Layer: What compounds when AI engineers leave the room]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 16:52:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 16:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</guid>
+      <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
+      <link>https://www.qbitai.com/2026/12/520243.html</link>
+      <description>&lt;![CDATA[这款空间相机抢先打入硅谷供应链，数据荒有解了！]]&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 13:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
       <category>Ai</category>
     </item>
   </channel>
