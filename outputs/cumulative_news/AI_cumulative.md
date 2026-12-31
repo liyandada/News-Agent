@@ -1,7 +1,34 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-31 03:25
+**最后更新时间**: 2026-12-31 12:53
+
+---
+
+## 🆕 最新更新 (2026-12-31 12:53)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [AI in 2027: What to Expect, and How We Got Here From 2020](https://www.marktechpost.com/2026/12/31/ai-in-2027/)
+**发布时间**: 2026-12-31 10:33
+
+#### [Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models](https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/)
+**发布时间**: 2026-12-31 08:32
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了](https://www.qbitai.com/2026/12/520277.html)
+**发布时间**: 2026-12-31 03:41
+
+#### [威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地](https://www.qbitai.com/2026/12/520260.html)
+**发布时间**: 2026-12-31 03:16
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-31日刊](https://hex2077.dev/docs/2026-12/2026-12-31/)
+**发布时间**: 2026-12-31 03:19
+
+#### [2026-12-30日刊](https://hex2077.dev/docs/2026-12/2026-12-30/)
+**发布时间**: 2026-12-30 03:28
 
 ---
 

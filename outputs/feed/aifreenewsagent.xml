@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 31 Dec 2026 03:25:00 GMT</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 03:25:53 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 12:53:00 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:08:37 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,59 +14,27 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</link>
-      <description>&lt;![CDATA[Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 23:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</guid>
+      <title>AI in 2027: What to Expect, and How We Got Here From 2020</title>
+      <link>https://www.marktechpost.com/2026/12/31/ai-in-2027/</link>
+      <description>&lt;![CDATA[AI in 2027: What to Expect, and How We Got Here From 2020]]&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 10:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/ai-in-2027/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[How Senpex built a logistics MCP server on Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 19:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</guid>
+      <title>Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models</title>
+      <link>https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</link>
+      <description>&lt;![CDATA[Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models]]&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 08:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Dropbox transforms product launch process with AWS Quick</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</link>
-      <description>&lt;![CDATA[Dropbox transforms product launch process with AWS Quick]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 16:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</link>
-      <description>&lt;![CDATA[From first sign-in to working app: AWS Quick User Group – Bengaluru]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>15 Best Agent Harnesses Compared: Same Model, Different Bill</title>
-      <link>https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</link>
-      <description>&lt;![CDATA[15 Best Agent Harnesses Compared: Same Model, Different Bill]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 22:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents</title>
-      <link>https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</link>
-      <description>&lt;![CDATA[Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 18:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
-      <link>https://www.qbitai.com/2026/12/520243.html</link>
-      <description>&lt;![CDATA[这款空间相机抢先打入硅谷供应链，数据荒有解了！]]&gt;</description>
-      <pubDate>Wed, 30 Dec 2026 13:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520243.html</guid>
+      <title>200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</title>
+      <link>https://www.qbitai.com/2026/12/520277.html</link>
+      <description>&lt;![CDATA[200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了]]&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 03:41:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520277.html</guid>
       <category>Ai</category>
     </item>
   </channel>

@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-31 03:25
+**最后更新时间**: 2026-12-31 13:08
+
+---
+
+## 🆕 最新更新 (2026-12-31 13:08)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [The unlikely driver of value stocks’ dramatic outperformance this year](https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 12:48
+
+#### [Forget the ‘death cross.’ The stock market just flashed a buy signal.](https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 12:31
+
+#### [Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.](https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 12:31
+
+#### [After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027](https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 12:30
+
+#### [Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds](https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 12:00
+
+#### [Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way](https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 11:49
+
+#### [Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes](https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 11:28
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Oil rises as Trump considers new strikes on Iran](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 12:02
+
+#### [Happy families make better businesses](https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 12:00
+
+#### [Copper surges after Trump imposes new tariff](https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 09:49
+
+#### [The new faces of American populism](https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
+
+#### [Test your knowledge of this year’s biggest corporate stories](https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
+
+#### [Activist short sellers enjoy revival as AI trade unravels](https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
+
+#### [‘Beaten and exhausted’: hedge funds suffer in AI rout](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
+
+#### [Offshore wind developers threaten to cancel or delay European projects](https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
+
+#### [Data centre developers pay up to win support from locals](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 05:00
 
 ---
 

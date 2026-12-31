@@ -1,7 +1,126 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-31 03:25
+**最后更新时间**: 2026-12-31 13:08
+
+---
+
+## 🆕 最新更新 (2026-12-31 13:08)
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [当辅助驾驶越来越普及，我们该如何衡量它的进步？](http://www.geekpark.net/news/376242)
+**发布时间**: 2026-12-31 19:57
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用](https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 19:18
+
+#### [Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题](https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 19:18
+
+#### [Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？](https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 19:04
+
+#### [InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码](https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 18:16
+
+#### [微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破](https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 18:08
+
+#### [一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布](https://www.infoq.cn/video/YMwpz8oZa6auBxYfZC7i?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 17:54
+
+#### [Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续](https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 17:23
+
+#### [让 Agent 住进操作系统，龙蜥想清楚了两件事](https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 16:30
+
+#### [黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡](https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 14:48
+
+#### [Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二](https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 14:00
+
+#### [groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能](https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 13:00
+
+#### [Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia](https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 12:00
+
+#### [转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB](https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 11:22
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子](https://www.tmtpost.com/8259557.html)
+**发布时间**: 2026-12-31 18:57
+
+#### [大疆与拓竹都存在竞业协议，但各有商业计算](https://www.tmtpost.com/8259577.html)
+**发布时间**: 2026-12-31 18:42
+
+#### [中国拟立AI法，大厂迎来新考验](https://www.tmtpost.com/8259269.html)
+**发布时间**: 2026-12-31 18:27
+
+#### [大疆的人才，大疆的对手](https://www.tmtpost.com/8259189.html)
+**发布时间**: 2026-12-31 18:21
+
+#### [后Astra时代，视触觉如何撬动机器人数据的下个千万小时？](https://www.tmtpost.com/8259191.html)
+**发布时间**: 2026-12-31 18:21
+
+#### [剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东](https://www.tmtpost.com/8259414.html)
+**发布时间**: 2026-12-31 18:16
+
+#### [400台机器人，“洗”出了2027具身智能分水岭](https://www.tmtpost.com/8258722.html)
+**发布时间**: 2026-12-31 18:02
+
+#### [AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代](https://www.tmtpost.com/8255337.html)
+**发布时间**: 2026-12-31 17:55
+
+#### [方源资本收购M Stand；好想来自有品牌推出常温乳品；亚朵发布全新高端生活方式品牌Nūra麓然｜消研所周报](https://www.tmtpost.com/8259393.html)
+**发布时间**: 2026-12-31 17:54
+
+#### [9家机构清仓套现2.22亿，奥来德2.48亿接盘未盈利TGV设备商](https://www.tmtpost.com/8259358.html)
+**发布时间**: 2026-12-31 16:52
+
+#### [2027年1月5日起，国内航线燃油附加费下降](https://www.tmtpost.com/8259463.html)
+**发布时间**: 2026-12-31 16:43
+
+#### [三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》](https://www.tmtpost.com/8259185.html)
+**发布时间**: 2026-12-31 16:29
+
+#### [复盘泡泡玛特开出的三家食品超市](https://www.tmtpost.com/8258492.html)
+**发布时间**: 2026-12-31 16:26
+
+#### [AI算力的下一个瓶颈在网络建设丨ToB产业观察](https://www.tmtpost.com/8259245.html)
+**发布时间**: 2026-12-31 16:13
+
+#### [A股2026年收官之日，4700多只个股飘红](https://www.tmtpost.com/8259466.html)
+**发布时间**: 2026-12-31 15:20
+
+#### [2026年度盘点：AI手机百花齐放，答案还在路上](https://www.tmtpost.com/8258620.html)
+**发布时间**: 2026-12-31 14:51
+
+#### [张兴海一家凑齐了一桌麻将](https://www.tmtpost.com/8258330.html)
+**发布时间**: 2026-12-31 14:51
+
+#### [脆皮捏捏乐的“爽感”经济学：3秒体验如何撑起一门生意？](https://www.tmtpost.com/8258608.html)
+**发布时间**: 2026-12-31 14:51
+
+#### [腾讯新年全员信曝光，马化腾说了27次AI](https://www.tmtpost.com/8259468.html)
+**发布时间**: 2026-12-31 14:24
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [新玩意 258｜少数派的编辑们最近买了啥？](https://sspai.com/post/122084)
+**发布时间**: 2026-12-31 18:29
+
+#### [告别 2026，用这些数据回顾这一年](https://sspai.com/post/121840)
+**发布时间**: 2026-12-31 15:58
+
+#### [城市漫游指南：在神户、在山与海之间散步](https://sspai.com/post/121822)
+**发布时间**: 2026-12-31 11:04
 
 ---
 
