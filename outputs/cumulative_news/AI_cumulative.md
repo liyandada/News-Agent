@@ -1,7 +1,30 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-31 12:53
+**最后更新时间**: 2027-01-01 03:31
+
+---
+
+## 🆕 最新更新 (2027-01-01 03:31)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ](https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/)
+**发布时间**: 2026-12-31 17:58
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/)
+**发布时间**: 2026-12-31 17:56
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [AI-powered approach could unlock more powerful magnets for fusion energy](https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231)
+**发布时间**: 2026-12-31 11:00
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
+**发布时间**: 2026-12-30 00:00
 
 ---
 

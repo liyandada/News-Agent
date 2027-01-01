@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-31 13:08
+**最后更新时间**: 2027-01-01 03:32
+
+---
+
+## 🆕 最新更新 (2027-01-01 03:32)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump to hit Canadian cars with 35% tariff in escalation of trade war](https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 03:19
+
+#### [Trump says ‘nothing imminent’ on Iran](https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800)
+**发布时间**: 2027-01-01 02:55
+
+#### [Why China is worried about AI’s encryption threat](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 01:00
+
+#### [Oil and Treasury yields jump as Trump weighs new strikes on Iran](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 23:03
+
+#### [US stocks post slim gains in worst year since 2022](https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 21:03
+
+#### [Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal](https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 17:32
+
+#### [My top 10 investing ‘duhs’ of 2026](https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c)
+**发布时间**: 2026-12-31 13:00
+
+#### [Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled](https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-31 11:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [The year’s most popular Moneyist letter came from a Walmart worker in his 70s](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 23:31
+
+#### [My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?](https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 23:15
+
+#### [How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.](https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 23:07
+
+#### [Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026](https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 20:59
+
+#### [Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.](https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 20:35
+
+#### [Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.](https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 19:21
+
+#### [The bond market is flashing a 5% warning for stocks and the economy ahead of 2027](https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 18:43
+
+#### [How the stock market has been transformed heading into 2027](https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 18:16
+
+#### [Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk](https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories)
+**发布时间**: 2026-12-31 18:01
 
 ---
 

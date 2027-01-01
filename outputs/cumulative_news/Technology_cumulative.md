@@ -1,7 +1,121 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-31 13:08
+**最后更新时间**: 2027-01-01 03:32
+
+---
+
+## 🆕 最新更新 (2027-01-01 03:32)
+### 📰 来源: [虎嗅网（科技板块）](https://www.huxiu.com/rss/1.xml)
+
+#### [为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起](https://www.huxiu.com/article/4919042.html?f=rss)
+**发布时间**: 2027-01-01 11:14
+
+#### [宋志平新年寄语：2027，重塑企业经营新范式](https://www.huxiu.com/article/4919041.html?f=rss)
+**发布时间**: 2027-01-01 11:11
+
+#### [马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖](https://www.huxiu.com/article/4919040.html?f=rss)
+**发布时间**: 2027-01-01 11:11
+
+#### [跨年夜“突生变局”，交易员火速押注美联储年中前加息三次](https://www.huxiu.com/article/4919039.html?f=rss)
+**发布时间**: 2027-01-01 11:08
+
+#### [AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了](https://www.huxiu.com/article/4919035.html?f=rss)
+**发布时间**: 2027-01-01 11:00
+
+#### [我按照这篇Nature论文，把人类首张黑洞照片复现了](https://www.huxiu.com/article/4918112.html?f=rss)
+**发布时间**: 2027-01-01 11:00
+
+#### [谭秦东没有等到赫拉克勒斯](https://www.huxiu.com/article/4919037.html?f=rss)
+**发布时间**: 2027-01-01 10:47
+
+#### [MPV成中国车企冲击百万级豪车新路径](https://www.huxiu.com/article/4919036.html?f=rss)
+**发布时间**: 2027-01-01 10:42
+
+#### [纪念2026年的10个决定性瞬间](https://www.huxiu.com/article/4919021.html?f=rss)
+**发布时间**: 2027-01-01 10:39
+
+#### [乾隆、后视镜和AI](https://www.huxiu.com/article/4919031.html?f=rss)
+**发布时间**: 2027-01-01 10:26
+
+#### [拟募资50亿元，国产显示芯片龙头集创北方再闯科创板](https://www.huxiu.com/article/4919030.html?f=rss)
+**发布时间**: 2027-01-01 10:23
+
+#### [当科学足够发达，命运的不公也将被精确定价](https://www.huxiu.com/article/4919029.html?f=rss)
+**发布时间**: 2027-01-01 10:09
+
+#### [宗馥莉称实业没有捷径，但娃哈哈在等更具体的答案](https://www.huxiu.com/article/4919027.html?f=rss)
+**发布时间**: 2027-01-01 09:56
+
+#### [回旋镖来了，Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用](https://www.huxiu.com/article/4919025.html?f=rss)
+**发布时间**: 2027-01-01 09:43
+
+#### [有研硅，为何要27亿买一家亏损公司？](https://www.huxiu.com/article/4919015.html?f=rss)
+**发布时间**: 2027-01-01 09:08
+
+#### [防止肥胖，要像猪一样吃饭](https://www.huxiu.com/article/4919016.html?f=rss)
+**发布时间**: 2027-01-01 09:06
+
+#### [2026全球AI4S融资Top10：生成假设便宜，验证假设昂贵](https://www.huxiu.com/article/4919014.html?f=rss)
+**发布时间**: 2027-01-01 09:01
+
+#### [年年有今日，岁岁有豹骨的某药酒](https://www.huxiu.com/article/4919013.html?f=rss)
+**发布时间**: 2027-01-01 08:56
+
+#### [新年贺词释放信号：高质量发展“向新向优”，背后是一场用人机制之变](https://www.huxiu.com/article/4919012.html?f=rss)
+**发布时间**: 2027-01-01 08:54
+
+#### [评上教授后的第二年，他把传统组会停了、不讲文献了](https://www.huxiu.com/article/4919009.html?f=rss)
+**发布时间**: 2027-01-01 08:34
+
+#### [十倍速时代，不孤而立](https://www.huxiu.com/article/4919008.html?f=rss)
+**发布时间**: 2027-01-01 08:30
+
+#### [这家中国公司如何把三星挤下去，成为全球第二大智能戒指品牌](https://www.huxiu.com/article/4918969.html?f=rss)
+**发布时间**: 2027-01-01 05:00
+
+#### [日本寿险大减值](https://www.huxiu.com/article/4919000.html?f=rss)
+**发布时间**: 2027-01-01 01:18
+
+#### [希望，就是我们自己](https://www.huxiu.com/article/4918998.html?f=rss)
+**发布时间**: 2027-01-01 00:16
+
+#### [祝愿腾讯，在2027年找到大航海时代的答案](https://www.huxiu.com/article/4918993.html?f=rss)
+**发布时间**: 2027-01-01 00:12
+
+#### [本田在印度越来越卖不动，却越来越离不开印度](https://www.huxiu.com/article/4918989.html?f=rss)
+**发布时间**: 2027-01-01 00:10
+
+#### [0.34元的股票，有人1.18元收购](https://www.huxiu.com/article/4918992.html?f=rss)
+**发布时间**: 2027-01-01 00:10
+
+#### [别再做时间的朋友了，AI时代“空间”才是你致富的朋友](https://www.huxiu.com/article/4918991.html?f=rss)
+**发布时间**: 2027-01-01 00:08
+
+#### [一根充电线的争议：源头把关才是真安全](https://www.huxiu.com/article/4918990.html?f=rss)
+**发布时间**: 2027-01-01 00:08
+
+#### [日本精密机床的七十年攻与守](https://www.huxiu.com/article/4918988.html?f=rss)
+**发布时间**: 2027-01-01 00:07
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-01 11:00
+
+#### [Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议](https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-01 10:00
+
+#### [Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤](https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 22:53
+
+#### [一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相](https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 22:44
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁](http://www.geekpark.net/news/376244)
+**发布时间**: 2027-01-01 08:44
 
 ---
 
