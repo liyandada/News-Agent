@@ -1,7 +1,38 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2027-01-01 03:31
+**最后更新时间**: 2027-01-01 13:24
+
+---
+
+## 🆕 最新更新 (2027-01-01 13:24)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [What Is a Distillation Attack? How It Works and Defenses](https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/)
+**发布时间**: 2027-01-01 12:28
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [这年头具身大模型的就业面，属实有点广了啊…](https://www.qbitai.com/2026/12/520408.html)
+**发布时间**: 2026-12-31 08:16
+
+#### [亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞](https://www.qbitai.com/2026/12/520409.html)
+**发布时间**: 2026-12-31 08:08
+
+#### [马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗](https://www.qbitai.com/2026/12/520392.html)
+**发布时间**: 2026-12-31 07:51
+
+#### [清华三兄弟：Skydive还需要更本质的创新](https://www.qbitai.com/2026/12/520348.html)
+**发布时间**: 2026-12-31 07:40
+
+#### [全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！](https://www.qbitai.com/2026/12/520322.html)
+**发布时间**: 2026-12-31 06:30
+
+#### [Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」](https://www.qbitai.com/2026/12/520317.html)
+**发布时间**: 2026-12-31 05:28
+
+#### [国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo](https://www.qbitai.com/2026/12/520306.html)
+**发布时间**: 2026-12-31 05:21
 
 ---
 

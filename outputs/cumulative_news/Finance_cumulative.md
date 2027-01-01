@@ -1,7 +1,44 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2027-01-01 03:32
+**最后更新时间**: 2027-01-01 13:25
+
+---
+
+## 🆕 最新更新 (2027-01-01 13:25)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
+**发布时间**: 2027-01-01 13:15
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [AI giants must rapidly report safety breaches under US states’ new laws](https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 11:17
+
+#### [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 11:00
+
+#### [10 wonderful walks around the world](https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d)
+**发布时间**: 2027-01-01 09:30
+
+#### [Big economies set to withstand AI jobs disruption in 2027, FT poll finds](https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
+
+#### [The world in business for 2027](https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
+
+#### [Did we misread the youth mental health crisis?](https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
+
+#### [Switzerland’s surplus bankers: unemployment in sector hits record high](https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
+
+#### [Kering chief’s comments could breach code of ethics, experts say](https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
+
+#### [Gucci puts a posh spin on the ‘prawn sandwich’ crisis](https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 05:00
 
 ---
 

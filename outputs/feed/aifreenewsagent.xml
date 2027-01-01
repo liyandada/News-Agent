@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 01 Jan 2027 03:31:00 GMT</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 03:33:00 GMT</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 13:24:00 GMT</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:25:46 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,19 +14,11 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</title>
-      <link>https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</link>
-      <description>&lt;![CDATA[CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ]]&gt;</description>
-      <pubDate>Thu, 31 Dec 2026 17:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link>
-      <description>&lt;![CDATA[Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform]]&gt;</description>
-      <pubDate>Thu, 31 Dec 2026 17:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</guid>
+      <title>What Is a Distillation Attack? How It Works and Defenses</title>
+      <link>https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</link>
+      <description>&lt;![CDATA[What Is a Distillation Attack? How It Works and Defenses]]&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 12:28:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</guid>
       <category>Ai</category>
     </item>
   </channel>
