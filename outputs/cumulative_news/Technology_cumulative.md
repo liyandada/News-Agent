@@ -1,7 +1,295 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2027-01-01 13:25
+**最后更新时间**: 2027-01-02 11:58
+
+---
+
+## 🆕 最新更新 (2027-01-02 11:58)
+### 📰 来源: [虎嗅网（科技板块）](https://www.huxiu.com/rss/1.xml)
+
+#### [一年卖6亿元的品牌“退场”，日式拉面重新洗牌](https://www.huxiu.com/article/4919269.html?f=rss)
+**发布时间**: 2027-01-02 19:06
+
+#### [报道126岁老人庆生的官方媒体，毫无常识也毫无尊严](https://www.huxiu.com/article/4919268.html?f=rss)
+**发布时间**: 2027-01-02 19:00
+
+#### [马斯克和杨立昆抖出了特斯拉机器人的AI底牌](https://www.huxiu.com/article/4919245.html?f=rss)
+**发布时间**: 2027-01-02 18:33
+
+#### [“电击梳”治脱发火爆全网，靠谱吗？](https://www.huxiu.com/article/4919267.html?f=rss)
+**发布时间**: 2027-01-02 18:24
+
+#### [81条划定红线，中国首部AI法：禁止恶意挖角与模型投毒、最高罚千万](https://www.huxiu.com/article/4919265.html?f=rss)
+**发布时间**: 2027-01-02 17:59
+
+#### [形式化失灵：索卡尔式“诈文”为何总能得手](https://www.huxiu.com/article/4919263.html?f=rss)
+**发布时间**: 2027-01-02 17:58
+
+#### [全球网络攻击潮背后：AI时代攻防力量已严重失衡](https://www.huxiu.com/article/4919262.html?f=rss)
+**发布时间**: 2027-01-02 17:56
+
+#### [营收4.64亿净利9309万，针管产量全国第二的温州企业要IPO了](https://www.huxiu.com/article/4919261.html?f=rss)
+**发布时间**: 2027-01-02 17:48
+
+#### [被系统困住的一线业务员](https://www.huxiu.com/article/4919260.html?f=rss)
+**发布时间**: 2027-01-02 17:37
+
+#### [Gucci高管“挤奶门”爆发，富婆怒了](https://www.huxiu.com/article/4919259.html?f=rss)
+**发布时间**: 2027-01-02 17:34
+
+#### [软件交付模式已足够成熟，那为什么还需要FDE模式？](https://www.huxiu.com/article/4919255.html?f=rss)
+**发布时间**: 2027-01-02 17:06
+
+#### [AI 没有摧毁绩优主义](https://www.huxiu.com/article/4919254.html?f=rss)
+**发布时间**: 2027-01-02 17:02
+
+#### [癌症可不可以用代码治愈？拆解翁家翌的启发式学习（Heuristic Learning）思想](https://www.huxiu.com/article/4919252.html?f=rss)
+**发布时间**: 2027-01-02 16:50
+
+#### [雷军，一笔回报80亿](https://www.huxiu.com/article/4919249.html?f=rss)
+**发布时间**: 2027-01-02 16:22
+
+#### [国产ERP遭遇“年末惊魂”](https://www.huxiu.com/article/4919248.html?f=rss)
+**发布时间**: 2027-01-02 16:17
+
+#### [茅于轼去世：聪明人太多了，缺的是有独立精神的人](https://www.huxiu.com/article/4919233.html?f=rss)
+**发布时间**: 2027-01-02 16:14
+
+#### [马斯克看好固态变压器：中美企业竞逐AI机房供电升级](https://www.huxiu.com/article/4919241.html?f=rss)
+**发布时间**: 2027-01-02 16:10
+
+#### [28家上市公司的1元股价保卫战](https://www.huxiu.com/article/4919247.html?f=rss)
+**发布时间**: 2027-01-02 16:10
+
+#### [账外之国：禁运之外的美国对古巴第三国准入裁量](https://www.huxiu.com/article/4919246.html?f=rss)
+**发布时间**: 2027-01-02 16:09
+
+#### [索马里女性处境迎来的一道微光。](https://www.huxiu.com/article/4919244.html?f=rss)
+**发布时间**: 2027-01-02 15:56
+
+#### [优绩主义甚至不利于人成功](https://www.huxiu.com/article/4919237.html?f=rss)
+**发布时间**: 2027-01-02 15:31
+
+#### [假如明天所有人都拥有100倍的生产力](https://www.huxiu.com/article/4919236.html?f=rss)
+**发布时间**: 2027-01-02 15:28
+
+#### [2027年第一起飞机迫降](https://www.huxiu.com/article/4919238.html?f=rss)
+**发布时间**: 2027-01-02 15:26
+
+#### [茅于轼去世：独立之精神，自由之思想](https://www.huxiu.com/article/4919234.html?f=rss)
+**发布时间**: 2027-01-02 15:15
+
+#### [2026年车企销量成绩单出炉](https://www.huxiu.com/article/4919231.html?f=rss)
+**发布时间**: 2027-01-02 14:32
+
+#### [硅谷狂生翁家翌，道歉了](https://www.huxiu.com/article/4919230.html?f=rss)
+**发布时间**: 2027-01-02 14:29
+
+#### [杭州禁穿洛丽塔，东北被骂上热搜，到底谁在纯恨东北？](https://www.huxiu.com/article/4919229.html?f=rss)
+**发布时间**: 2027-01-02 14:28
+
+#### [CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑](https://www.huxiu.com/article/4919227.html?f=rss)
+**发布时间**: 2027-01-02 14:02
+
+#### [AI会让金融风险重新聚集吗？](https://www.huxiu.com/article/4919226.html?f=rss)
+**发布时间**: 2027-01-02 13:40
+
+#### [五六百元的惠民保，谁在买？](https://www.huxiu.com/article/4919225.html?f=rss)
+**发布时间**: 2027-01-02 13:40
+
+#### [CES2027，全球汽车产业正在重新下注](https://www.huxiu.com/article/4919224.html?f=rss)
+**发布时间**: 2027-01-02 13:12
+
+#### [AI文案的“顺滑悖论”：为什么越丝滑的策划文案，越难换来一次有效转化](https://www.huxiu.com/article/4919223.html?f=rss)
+**发布时间**: 2027-01-02 13:04
+
+#### [具身智能2027：热潮能否延续？](https://www.huxiu.com/article/4919219.html?f=rss)
+**发布时间**: 2027-01-02 12:28
+
+#### [B300的FP64加速83倍，英伟达高精度计算有救了](https://www.huxiu.com/article/4919218.html?f=rss)
+**发布时间**: 2027-01-02 12:25
+
+#### [8年心血险被AI截胡，韦神提前交卷422页论文](https://www.huxiu.com/article/4919217.html?f=rss)
+**发布时间**: 2027-01-02 12:24
+
+#### [新势力2026年交卷：零跑破百万，小鹏小米理想争第二](https://www.huxiu.com/article/4919215.html?f=rss)
+**发布时间**: 2027-01-02 12:14
+
+#### [AI 倒查了100万篇论文，我支持学术打假，也害怕学术打假](https://www.huxiu.com/article/4919212.html?f=rss)
+**发布时间**: 2027-01-02 12:09
+
+#### [80岁以后，想自己上厕所，得有哪些本事？](https://www.huxiu.com/article/4919211.html?f=rss)
+**发布时间**: 2027-01-02 12:07
+
+#### [一个人， 如何成为一家公司？](https://www.huxiu.com/article/4919210.html?f=rss)
+**发布时间**: 2027-01-02 12:06
+
+#### [有人一年投60万，2026你为AI花了多少钱？](https://www.huxiu.com/article/4919209.html?f=rss)
+**发布时间**: 2027-01-02 12:06
+
+#### [说好鸣108响，为什么直播只给了3下？](https://www.huxiu.com/article/4919208.html?f=rss)
+**发布时间**: 2027-01-02 12:03
+
+#### [72小时上报落地，纽约州开启大模型强制监管时代](https://www.huxiu.com/article/4919206.html?f=rss)
+**发布时间**: 2027-01-02 11:49
+
+#### [AI“狂卷”，人类真的能“大睡”吗？](https://www.huxiu.com/article/4919205.html?f=rss)
+**发布时间**: 2027-01-02 11:48
+
+#### [又一机器人公司被卖了](https://www.huxiu.com/article/4919204.html?f=rss)
+**发布时间**: 2027-01-02 11:34
+
+#### [韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”](https://www.huxiu.com/article/4919203.html?f=rss)
+**发布时间**: 2027-01-02 11:17
+
+#### [躲过了健身房跑路，没躲过AI 应用停服](https://www.huxiu.com/article/4919201.html?f=rss)
+**发布时间**: 2027-01-02 11:12
+
+#### [胖东来梦之城：用京东的死局，盖一座65亿的楼](https://www.huxiu.com/article/4919200.html?f=rss)
+**发布时间**: 2027-01-02 11:08
+
+#### [订单爆满，硅片的好日子要来了](https://www.huxiu.com/article/4919199.html?f=rss)
+**发布时间**: 2027-01-02 11:06
+
+#### [国际投行高盛，如何看待2027年的全球经济和股市？](https://www.huxiu.com/article/4918227.html?f=rss)
+**发布时间**: 2027-01-02 11:00
+
+#### [补完罗振宇的跨年演讲，做了3条笔记](https://www.huxiu.com/article/4919197.html?f=rss)
+**发布时间**: 2027-01-02 10:56
+
+#### [2027：选票、焦虑与权力的再分配](https://www.huxiu.com/article/4919196.html?f=rss)
+**发布时间**: 2027-01-02 10:50
+
+#### [配套4.4吉瓦新增发电、一签二十年：AI“物理基建税”拟改记到云巨头账上](https://www.huxiu.com/article/4919194.html?f=rss)
+**发布时间**: 2027-01-02 10:46
+
+#### [国模算力收紧，先卡了老年大学的脖子](https://www.huxiu.com/article/4919195.html?f=rss)
+**发布时间**: 2027-01-02 10:44
+
+#### [别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年](https://www.huxiu.com/article/4919192.html?f=rss)
+**发布时间**: 2027-01-02 10:38
+
+#### [AI越来越"全能"，哈佛耶鲁们决定重做文科](https://www.huxiu.com/article/4919175.html?f=rss)
+**发布时间**: 2027-01-02 10:17
+
+#### [韩国“尸皮针” 想进中国，人体数据规模太小拿不了证，也撑不起十四亿人大市场](https://www.huxiu.com/article/4919189.html?f=rss)
+**发布时间**: 2027-01-02 10:08
+
+#### [潘石屹夫妻这一次很可能两头挨打](https://www.huxiu.com/article/4919186.html?f=rss)
+**发布时间**: 2027-01-02 10:02
+
+#### [中国面板产业，正在重新定义增长](https://www.huxiu.com/article/4919185.html?f=rss)
+**发布时间**: 2027-01-02 09:52
+
+#### [死人在认错，伪人开晚会](https://www.huxiu.com/article/4919184.html?f=rss)
+**发布时间**: 2027-01-02 09:40
+
+#### [求求各大APP的年终报告，不要再假装懂我](https://www.huxiu.com/article/4919183.html?f=rss)
+**发布时间**: 2027-01-02 09:27
+
+#### [有些公关稿得晚点再看](https://www.huxiu.com/article/4919182.html?f=rss)
+**发布时间**: 2027-01-02 09:22
+
+#### [2027年AI 往哪走？三强分立，OpenAI 迎生死年](https://www.huxiu.com/article/4919178.html?f=rss)
+**发布时间**: 2027-01-02 09:13
+
+#### [连韦神都被AI 逼急了，8年心血422页论文紧急交卷，只因有人靠AI 抢跑](https://www.huxiu.com/article/4919177.html?f=rss)
+**发布时间**: 2027-01-02 09:07
+
+#### [AI还没替普通人省钱，却先收了一笔“物理基建税”](https://www.huxiu.com/article/4919176.html?f=rss)
+**发布时间**: 2027-01-02 08:28
+
+#### [算力美元：美元霸权的新形态，私人信用的新风险](https://www.huxiu.com/article/4919170.html?f=rss)
+**发布时间**: 2027-01-02 01:51
+
+#### [造车六年，富士康交了多少学费？](https://www.huxiu.com/article/4919167.html?f=rss)
+**发布时间**: 2027-01-02 00:29
+
+#### [古巴的咖啡产业，为什么输给了蔗糖？](https://www.huxiu.com/article/4919164.html?f=rss)
+**发布时间**: 2027-01-02 00:24
+
+#### [交通运维进入结果付费时代，但合同还没完全跑通](https://www.huxiu.com/article/4919163.html?f=rss)
+**发布时间**: 2027-01-02 00:05
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [奚文泽：驯服与重构等离子体运行：面向终极聚变控制的方法论 | 钛资本前沿科技组](https://www.tmtpost.com/8238822.html)
+**发布时间**: 2027-01-02 18:23
+
+#### [《沙丘3》大战五月天，跨年档变天了](https://www.tmtpost.com/8260437.html)
+**发布时间**: 2027-01-02 18:22
+
+#### [全世界都在调用中国的智能，钱被谁赚走了？](https://www.tmtpost.com/8260429.html)
+**发布时间**: 2027-01-02 18:22
+
+#### [CES 2027 ：PC 厂商想让你给 AI 单配一台电脑](https://www.tmtpost.com/8260361.html)
+**发布时间**: 2027-01-02 18:20
+
+#### [韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”](https://www.tmtpost.com/8260324.html)
+**发布时间**: 2027-01-02 15:19
+
+#### [2027，大厂开始争夺打工人的电脑](https://www.tmtpost.com/8260346.html)
+**发布时间**: 2027-01-02 15:18
+
+#### [OpenAI跨年夜最新研究：或许真的存在多元宇宙](https://www.tmtpost.com/8260323.html)
+**发布时间**: 2027-01-02 15:18
+
+#### [2027年消费赛道的5个确定性](https://www.tmtpost.com/8260321.html)
+**发布时间**: 2027-01-02 15:17
+
+#### [订单爆满，硅片的好日子要来了](https://www.tmtpost.com/8260316.html)
+**发布时间**: 2027-01-02 15:15
+
+#### [中国面板产业，正在重新定义增长](https://www.tmtpost.com/8260276.html)
+**发布时间**: 2027-01-02 15:15
+
+#### [本田在印度越来越卖不动，却越来越离不开印度](https://www.tmtpost.com/8259805.html)
+**发布时间**: 2027-01-02 09:52
+
+#### [马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势](https://www.tmtpost.com/8260200.html)
+**发布时间**: 2027-01-02 09:52
+
+#### [古巴的咖啡产业，为什么输给了蔗糖？](https://www.tmtpost.com/8260224.html)
+**发布时间**: 2027-01-02 09:51
+
+#### [造车六年，富士康交了多少学费？](https://www.tmtpost.com/8260225.html)
+**发布时间**: 2027-01-02 09:49
+
+#### [10亿元砸下在华工厂后，三养为什么还卖“临期酱”？](https://www.tmtpost.com/8260230.html)
+**发布时间**: 2027-01-02 09:49
+
+#### [2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌](https://www.tmtpost.com/8260199.html)
+**发布时间**: 2027-01-02 09:05
+
+#### [Edge AI Daily 早报（1月2日）](https://www.tmtpost.com/8260236.html)
+**发布时间**: 2027-01-02 08:12
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)
+**发布时间**: 2027-01-02 11:02
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AI 系统测试：新场景下的同源技术](https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-02 11:00
+
+#### [Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用](https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-02 10:00
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [又找到 7 个有意思的开源项目，这次推荐的有点杂。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539358&idx=1&sn=8dfe02d8a654c2b1d56d1accaaaa2e14)
+**发布时间**: 2027-01-02 10:30
+
+#### [盘点 12 月最火火火的 GitHub 开源项目，本次有 12 个。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539351&idx=1&sn=51581754c1130ab5cc8e25be1c35e559)
+**发布时间**: 2027-01-01 13:35
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道](http://www.geekpark.net/news/376246)
+**发布时间**: 2027-01-02 08:15
 
 ---
 

@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 01 Jan 2027 13:24:00 GMT</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 13:25:46 GMT</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 11:57:00 GMT</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:58:04 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,11 +14,19 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>What Is a Distillation Attack? How It Works and Defenses</title>
-      <link>https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</link>
-      <description>&lt;![CDATA[What Is a Distillation Attack? How It Works and Defenses]]&gt;</description>
-      <pubDate>Fri, 01 Jan 2027 12:28:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</guid>
+      <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+      <link>https://www.qbitai.com/2027/01/520632.html</link>
+      <description>&lt;![CDATA[爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力]]&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 14:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2027/01/520632.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input</title>
+      <link>https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</link>
+      <description>&lt;![CDATA[Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input]]&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/</guid>
       <category>Ai</category>
     </item>
   </channel>

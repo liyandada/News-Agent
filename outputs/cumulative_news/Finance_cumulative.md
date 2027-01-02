@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2027-01-01 13:25
+**最后更新时间**: 2027-01-02 11:58
+
+---
+
+## 🆕 最新更新 (2027-01-02 11:58)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My husband has two kids. Should they get a share of his $650,000 401(k)?](https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories)
+**发布时间**: 2027-01-02 11:15
+
+#### [Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories)
+**发布时间**: 2027-01-02 02:26
+
+#### [‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
+**发布时间**: 2027-01-01 17:22
+
+#### [My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
+**发布时间**: 2027-01-01 16:01
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Attacks severely disrupt Gulf air travel](https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 11:06
+
+#### [US and Israel launch strikes against Iran to reignite Middle East conflict](https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 09:38
+
+#### [Trump gambles against battle-hardened Iran](https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 06:19
+
+#### [Western brands confront new reality in China](https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 05:00
+
+#### [Penguin Random House owner targets AI earnings boost](https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 05:00
+
+#### [Brussels set to shake up EU copyright laws for the age of AI](https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 05:00
+
+#### [Trump’s $12bn critical minerals scheme struggles to land import deals](https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 05:00
+
+#### [Trump pins legacy on revival of Iran war](https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 04:08
+
+#### [Iran tests the Democrats’ power](https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1)
+**发布时间**: 2027-01-02 03:53
+
+#### [US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes](https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 21:57
+
+#### [Trump, Cuba and a recipe for global conflict](https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1)
+**发布时间**: 2027-01-01 14:19
 
 ---
 
